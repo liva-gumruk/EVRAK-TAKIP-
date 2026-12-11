@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Liva Gümrükleme · Antrepo Evrak Listesi</title>
+<link rel="icon" href="../logo/liva-isaret.svg">
+<meta name="theme-color" content="#003f44">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="../logo/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Liva Evrak">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600;700&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+<style>
+:root{color-scheme:light;--pet:#003f44;--tur:#00abbd;--acik:#7fe6ef;--tur-d:#00777a;--org:#e4572e;--zem:#f0f7f7;--ink:#0e1a1b;--mut:#465b5d;--line:#d4e4e4;--ok:#1d6b52;--okz:#e6f6f2;--bz:#b23a14;--bzz:#fff1ec}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--zem);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+h1,h2{font-family:'Titillium Web',Inter,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(3vw,14px)}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #ffb02e;outline-offset:2px}
+header{background:var(--pet);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px}
+header img{height:48px;display:block}
+header h1{font-size:28px}
+header p{margin:2px 0 0;color:#bfe3e6;font-size:14px}
+.ozet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 12px}
+.ozet button{font:inherit;color:inherit;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;min-height:44px}
+.ozet b{display:block;font:700 34px/1.05 'Titillium Web',sans-serif;color:var(--pet)}
+.ozet span{color:var(--mut);font-size:15px}
+.ozet [aria-pressed=true]{border-color:var(--pet);background:var(--pet);color:#fff}.ozet [aria-pressed=true] b{color:#fff}.ozet [aria-pressed=true] span{color:#cfeef1}
+.ara{display:flex;flex-wrap:wrap;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.ara label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--mut)}
+.ara label.q{flex:1 1 280px}
+input,select{font:inherit;font-size:16px;color:var(--ink);min-height:48px;padding:8px 12px;border:2px solid var(--line);border-radius:8px;background:#fff}
+input:focus,select:focus{border-color:var(--tur);outline:none}
+.bilgi{color:var(--mut);font-size:14px;margin:10px 2px}
+#list{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.bas,.row{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1.8fr) minmax(0,1.8fr);gap:4px 16px;padding:12px 16px}
+.bas{background:var(--pet);color:#fff;font-size:13px;font-weight:600;letter-spacing:.02em}
+.row{border-top:1px solid var(--line)}
+.row:nth-child(even){background:#fafdfd}
+.row b{font-size:16px;overflow-wrap:anywhere}.m{color:var(--mut);font-size:14px}
+.p{font-weight:600;letter-spacing:.03em}
+.s{display:inline-block;font-weight:600;font-size:13px;padding:3px 10px;border-radius:20px}
+.s.ok{background:var(--okz);color:var(--ok)}.s.bz{background:var(--bzz);color:var(--bz)}
+.fb{font:inherit;font-size:14px;font-weight:600;color:var(--pet);background:var(--zem);border:1px solid var(--line);border-radius:6px;min-height:40px;padding:6px 12px;margin-top:6px;cursor:pointer}
+.bos{padding:36px 16px;color:var(--mut)}
+dialog{width:min(900px,calc(100vw - 20px));max-height:92vh;overflow:auto;border:0;border-radius:12px;padding:18px}
+dialog::backdrop{background:#000b}dialog h2{color:var(--pet);font-size:22px}
+.pic{margin:12px 0;border:1px solid var(--line);overflow:auto;max-height:70vh}.pic img{display:block;width:100%;cursor:zoom-in}.pic img.big{width:230%;max-width:none;cursor:zoom-out}
+.kapat{font:inherit;font-weight:600;background:var(--tur-d);color:#fff;border:0;border-radius:8px;min-height:48px;padding:0 22px;cursor:pointer}
+footer{color:var(--mut);font-size:14px;padding:18px 0 40px}
+@media(max-width:760px){.bas{display:none}.row{grid-template-columns:minmax(0,1fr) auto}.row>:nth-child(3),.row>:nth-child(4){grid-column:1/-1}.ozet b{font-size:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="../logo/liva-logo-beyaz.svg" alt="Liva Gümrükleme">
+  <div><h1>Antrepo Evrak Listesi</h1><p id="up">Yükleniyor…</p></div>
+</div></header>
+<main class="wrap">
+  <div class="ozet" id="ozet"></div>
+  <div class="ara">
+    <label class="q">Firma veya plaka ara<input id="q" type="search" placeholder="Örn. NOBEL ya da 34 HMG 810" autocomplete="off"></label>
+    <label>Ay<select id="ay"></select></label>
+    <label>Kurye listesi<select id="g"></select></label>
+  </div>
+  <p class="bilgi" id="say"></p>
+  <div id="list"><p class="bos">Yükleniyor…</p></div>
+</main>
+<footer class="wrap">Liva Dış Ticaret ve Lojistik · 0216 456 68 90 · Bu liste gün içinde belli saatlerde güncellenir. Bu sayfa yalnızca antrepo içindir; bağlantıyı başkalarıyla paylaşmayın.</footer>
+<dialog id="dlg" aria-label="Teslim formu"></dialog>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s??'').toLocaleUpperCase('tr').replace(/İ/g,'I').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Z0-9]/g,'');
+const AYLAR=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+const ayAd=k=>{const[y,m]=k.split('-');return AYLAR[+m-1]+' '+y};
+let K=[],tab='E';
+function draw(){
+  const q=norm($('q').value),ay=$('ay').value,g=$('g').value;
+  const f=K.filter(r=>(!ay||r[9]===ay)&&(!g||r[0]===g)&&(!q||norm(r[1]+' '+r[2]+' '+r[5]+' '+r[6]).includes(q)));
+  const c={E:0,T:0,A:f.length};for(const r of f)c[r[4]]=(c[r[4]]||0)+1;
+  $('ozet').innerHTML=[['E','Ofiste bekliyor'],['T','Teslim edildi'],['A','Hepsi']].map(([k,t])=>`<button data-t="${k}" aria-pressed="${k===tab}"><b>${c[k]||0}</b><span>${t}</span></button>`).join('');
+  const l=f.filter(r=>tab==='A'||r[4]===tab);
+  $('say').textContent=`${l.length} evrak gösteriliyor`+(ay?` · ${ayAd(ay)}`:'')+(g?` · ${g} kuryesi`:'');
+  $('list').innerHTML=l.length?'<div class="bas"><span>Firma / Kurye</span><span>Plaka</span><span>Evrak</span><span>Durum</span></div>'+l.map(r=>`<div class="row"><div><b>${esc(r[1])}</b><div class="m">${esc(r[0])} kuryesi</div></div><div class="p">${esc(r[2])}</div><div class="m">${esc(r[3]||'Zarf')}</div><div>${r[4]==='T'?`<span class="s ok">Teslim edildi ${esc(r[7])}</span>${r[5]||r[6]?`<div class="m">${esc([r[5],r[6]].filter(Boolean).join(', '))}</div>`:''}${r[8].length?`<button class="fb" data-i="${K.indexOf(r)}">Teslim formunu gör</button>`:''}`:'<span class="s bz">Ofiste</span>'}</div></div>`).join(''):'<p class="bos">Bu aramaya uyan evrak yok.</p>';
+}
+function gunler(){
+  const ay=$('ay').value,eski=$('g').value;
+  const gs=[...new Set(K.filter(r=>!ay||r[9]===ay).map(r=>r[0]))];
+  $('g').innerHTML='<option value="">Bütün listeler</option>'+gs.map(x=>`<option${x===eski?' selected':''}>${esc(x)}</option>`).join('');
+}
+$('ozet').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;draw()}};
+$('list').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const r=K[+b.dataset.i],D=$('dlg');
+  D.innerHTML=`<h2>${esc(r[1])}</h2><p class="m">${esc([r[2],r[0]+' kuryesi','Teslim '+r[7],[r[5],r[6]].filter(Boolean).join(', ')].filter(Boolean).join(' · '))}</p>${r[8].map(x=>`<div class="pic"><img src="../f/${x}" alt="Taranmış teslim formu"></div>`).join('')}<p class="m">Büyütmek için forma dokunun.</p><button class="kapat" id="kapat">Kapat</button>`;
+  D.querySelectorAll('img').forEach(i=>i.onclick=()=>i.classList.toggle('big'));$('kapat').onclick=()=>D.close();D.showModal()};
+$('q').oninput=draw;$('ay').onchange=()=>{gunler();draw()};$('g').onchange=draw;
+fetch('liste.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  K=(Array.isArray(d.k)?d.k:[]).filter(r=>Array.isArray(r)&&r.length>=8).map(r=>[...r.slice(0,8).map(x=>String(x??'')),(Array.isArray(r[8])?r[8]:[]).map(String).filter(x=>/^[a-f0-9]{24}\.jpg$/.test(x)),/^\d{4}-\d{2}$/.test(r[9])?r[9]:'']);
+  const sk=r=>r[9]+r[0].slice(0,2)+(r[0].includes('Öğlen')?'1':'0');
+  K.sort((a,b)=>sk(b).localeCompare(sk(a))||a[1].localeCompare(b[1],'tr'));
+  const t=new Date(d.guncel);$('up').textContent=isNaN(t)?'':'Son güncelleme: '+t.toLocaleString('tr-TR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+  const aylar=[...new Set(K.map(r=>r[9]).filter(Boolean))].sort().reverse();
+  $('ay').innerHTML='<option value="">Bütün aylar</option>'+aylar.map(k=>`<option value="${k}">${ayAd(k)}</option>`).join('');
+  if(aylar.length)$('ay').value=aylar[0];
+  gunler();draw();
+}).catch(()=>{$('list').innerHTML='<p class="bos">Liste yüklenemedi, sayfayı yenileyin.</p>';$('up').textContent=''});
+}
+</script>
+</body>
+</html>
