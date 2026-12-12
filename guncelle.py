@@ -10,7 +10,7 @@ Kullanım:
 kayitlar.jsonl: Evrak Takip "evrak" koleksiyonundaki belgeler, her satırda {"id":..., "data":{...}}.
 Tuz (gizli metin) ve antrepo klasör adı depoda tutulmaz; ortam değişkeniyle verilir.
 """
-import datetime, hashlib, json, os, re, shutil, sys
+import datetime, hashlib, json, os, re, shutil, sys, unicodedata
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(KOK, 'docs')
@@ -25,8 +25,40 @@ def kod(s):
     return s.replace('O', '0').replace('I', '1').replace('L', '1')
 
 
+DUR = {'LTD', 'STI', 'SIRKETI', 'AS', 'TIC', 'TICARET', 'SAN', 'SANAYI', 'VE', 'LOJ', 'LOJISTIK', 'TURKEY',
+       'TURKIYE', 'TR', 'GALATA', 'HARICI', 'KG', 'IC', 'DIS', 'IHR', 'ITH', 'LTDSTI'}
+
+
+def firma_kelimeleri(s):
+    """Sitedeki JS ile birebir aynı: büyük harf, parantez içi atılır, Türkçe harfler sadeleşir, ekler (LTD, ŞTİ...) çıkar."""
+    s = re.sub(r'\(.*?\)', ' ', str(s or '').upper().replace('i', 'I'))
+    s = s.translate(str.maketrans('ÇĞİÖŞÜ', 'CGIOSU'))
+    s = ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c))
+    s = re.sub(r'[^A-Z0-9]+', ' ', s).strip()
+    return [t for t in s.split(' ') if len(t) >= 2 and t not in DUR and not t[0].isdigit()]
+
+
+def firma_anahtarlari(firma):
+    """Firma araması için: ilk kelimenin 4+ harfli başları ve 3+ harfli tüm kelimeler."""
+    k = firma_kelimeleri(firma)
+    out = set()
+    if k:
+        out.update(k[0][:n] for n in range(4, len(k[0]) + 1))
+    out.update(t for t in k if len(t) >= 3)
+    return {anahtar('F' + t) for t in out}
+
+
 def anahtar(s):
     return hashlib.sha256((BIBER + ':' + kod(s)).encode()).hexdigest()[:20]
+
+
+def kisalt(ad):
+    """KVKK: teslim alanın soyadı sitede kısaltılır (Fatih Can -> Fatih C.)."""
+    k = str(ad or '').split()
+    if len(k) < 2:
+        return ' '.join(k)
+    son = next((c for c in k[-1] if c.isalpha()), '')
+    return ' '.join(k[:-1]) + (' ' + son.upper() + '.' if son else '')
 
 
 def ts(s):
@@ -114,12 +146,15 @@ def yaz(kayitlar, tuz, antrepo):
     gruplar = {}
     for s in rows:
         satir = {'l': s['liste'], 'fi': s['firma'], 'p': s['plaka'], 'ev': s['evrak'], 'd': s['durum'],
-                 'a': s['alan'], 'af': s['alanFirma'], 't': s['tarih'], 'f': [a for a in s['formlar'] if var(a)]}
-        anahtarlar = {anahtar(s['plaka'])} if len(kod(s['plaka'])) >= 4 else set()
-        if len(kod(s['ozet'])) >= 8:
-            anahtarlar.add(anahtar(s['ozet']))
-        for a in anahtarlar:
-            gruplar.setdefault(a, []).append(satir)
+                 'a': kisalt(s['alan']), 'af': s['alanFirma'], 't': s['tarih'], 'f': [a for a in s['formlar'] if var(a)]}
+        # plaka dosyası: tam bilgi (teslim alan, form). Firma dosyası: yalnızca özet, plaka gizli; teslim bilgisi yok.
+        if len(kod(s['plaka'])) >= 4:
+            gruplar.setdefault(anahtar(s['plaka']), []).append(satir)
+        p = re.sub(r'\s', '', s['plaka'])
+        kisa = {'l': s['liste'], 'fi': s['firma'], 'p': (p[:2] + ' ••• ' + p[-2:]) if len(p) > 4 else '•••',
+                'ev': s['evrak'], 'd': s['durum'], 't': s['tarih']}
+        for a in firma_anahtarlari(s['firma']):
+            gruplar.setdefault(a, []).append(kisa)
     e = os.path.join(DOCS, 'e')
     shutil.rmtree(e, ignore_errors=True)
     os.makedirs(e)
