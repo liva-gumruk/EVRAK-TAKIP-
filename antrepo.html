@@ -84,12 +84,12 @@ const ayAd=k=>{const[y,m]=k.split('-');return AYLAR[+m-1]+' '+y};
 let K=[],tab='E';
 function draw(){
   const q=norm($('q').value),ay=$('ay').value,g=$('g').value;
-  const f=K.filter(r=>(!ay||r[9]===ay)&&(!g||r[0]===g)&&(!q||norm(r[1]+' '+r[2]+' '+r[5]+' '+r[6]).includes(q)));
+  const f=K.filter(r=>(!ay||r[9]===ay)&&(!g||r[0]===g)&&(!q||r.n.includes(q)));
   const c={E:0,T:0,A:f.length};for(const r of f)c[r[4]]=(c[r[4]]||0)+1;
   $('ozet').innerHTML=[['E','Ofiste bekliyor'],['T','Teslim edildi'],['A','Hepsi']].map(([k,t])=>`<button data-t="${k}" aria-pressed="${k===tab}"><b>${c[k]||0}</b><span>${t}</span></button>`).join('');
   const l=f.filter(r=>tab==='A'||r[4]===tab);
   $('say').textContent=`${l.length} evrak gösteriliyor`+(ay?` · ${ayAd(ay)}`:'')+(g?` · ${g} kuryesi`:'');
-  $('list').innerHTML=l.length?'<div class="bas"><span>Firma / Kurye</span><span>Plaka</span><span>Evrak</span><span>Durum</span></div>'+l.map(r=>`<div class="row"><div><b>${esc(r[1])}</b><div class="m">${esc(r[0])} kuryesi</div></div><div class="p">${esc(r[2])}</div><div class="m">${esc(r[3]||'Zarf')}</div><div>${r[4]==='T'?`<span class="s ok">Teslim edildi ${esc(r[7])}</span>${r[5]||r[6]?`<div class="m">${esc([r[5],r[6]].filter(Boolean).join(', '))}</div>`:''}${r[8].length?`<button class="fb" data-i="${K.indexOf(r)}">Teslim formunu gör</button>`:''}`:'<span class="s bz">Ofiste</span>'}</div></div>`).join(''):'<p class="bos">Bu aramaya uyan evrak yok.</p>';
+  $('list').innerHTML=l.length?'<div class="bas"><span>Firma / Kurye</span><span>Plaka</span><span>Evrak</span><span>Durum</span></div>'+l.map(r=>`<div class="row"><div><b>${esc(r[1])}</b><div class="m">${esc(r[0])} kuryesi</div></div><div class="p">${esc(r[2])}</div><div class="m">${esc(r[3]||'Zarf')}</div><div>${r[4]==='T'?`<span class="s ok">Teslim edildi ${esc(r[7])}</span>${r[5]||r[6]?`<div class="m">${esc([r[5],r[6]].filter(Boolean).join(', '))}</div>`:''}${r[8].length?`<button class="fb" data-i="${r.i}">Teslim formunu gör</button>`:''}`:'<span class="s bz">Ofiste</span>'}</div></div>`).join(''):'<p class="bos">Bu aramaya uyan evrak yok.</p>';
 }
 function gunler(){
   const ay=$('ay').value,eski=$('g').value;
@@ -100,17 +100,25 @@ $('ozet').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t
 $('list').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const r=K[+b.dataset.i],D=$('dlg');
   D.innerHTML=`<h2>${esc(r[1])}</h2><p class="m">${esc([r[2],r[0]+' kuryesi','Teslim '+r[7],[r[5],r[6]].filter(Boolean).join(', ')].filter(Boolean).join(' · '))}</p>${r[8].map(x=>`<div class="pic"><img src="../f/${x}" alt="Taranmış teslim formu"></div>`).join('')}<p class="m">Büyütmek için forma dokunun.</p><button class="kapat" id="kapat">Kapat</button>`;
   D.querySelectorAll('img').forEach(i=>i.onclick=()=>i.classList.toggle('big'));$('kapat').onclick=()=>D.close();D.showModal()};
-$('q').oninput=draw;$('ay').onchange=()=>{gunler();draw()};$('g').onchange=draw;
+let zt;$('q').oninput=()=>{clearTimeout(zt);zt=setTimeout(draw,120)};$('ay').onchange=()=>{gunler();draw()};$('g').onchange=draw;
+let son=0;
+function yukle(){son=Date.now();
 fetch('liste.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   K=(Array.isArray(d.k)?d.k:[]).filter(r=>Array.isArray(r)&&r.length>=8).map(r=>[...r.slice(0,8).map(x=>String(x??'')),(Array.isArray(r[8])?r[8]:[]).map(String).filter(x=>/^[a-f0-9]{24}\.jpg$/.test(x)),/^\d{4}-\d{2}$/.test(r[9])?r[9]:'']);
   const sk=r=>r[9]+r[0].slice(0,2)+(r[0].includes('Öğlen')?'1':'0');
   K.sort((a,b)=>sk(b).localeCompare(sk(a))||a[1].localeCompare(b[1],'tr'));
+  K.forEach((r,i)=>{r.i=i;r.n=norm(r[1]+' '+r[2]+' '+r[5]+' '+r[6])});
   const t=new Date(d.guncel);$('up').textContent=isNaN(t)?'':'Son güncelleme: '+t.toLocaleString('tr-TR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
   const aylar=[...new Set(K.map(r=>r[9]).filter(Boolean))].sort().reverse();
-  $('ay').innerHTML='<option value="">Bütün aylar</option>'+aylar.map(k=>`<option value="${k}">${ayAd(k)}</option>`).join('');
-  if(aylar.length)$('ay').value=aylar[0];
+  const sAy=$('ay').value;
+  $('ay').innerHTML='<option value="">Bütün aylar</option>'+aylar.map(k=>`<option value="${k}"${k===sAy?' selected':''}>${ayAd(k)}</option>`).join('');
   gunler();draw();
-}).catch(()=>{$('list').innerHTML='<p class="bos">Liste yüklenemedi, sayfayı yenileyin.</p>';$('up').textContent=''});
+}).catch(()=>{if(!K.length){$('list').innerHTML='<p class="bos">Liste yüklenemedi, sayfayı yenileyin.</p>';$('up').textContent=''}});
+}
+yukle();
+// sayfa açık kalırsa liste kendiliğinden yenilensin
+setInterval(()=>{if(!document.hidden&&!$('dlg').open)yukle()},10*60e3);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-son>5*60e3&&!$('dlg').open)yukle()});
 }
 </script>
 </body>
