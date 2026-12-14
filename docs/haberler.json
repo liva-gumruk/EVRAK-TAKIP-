@@ -1,6 +1,22 @@
 {
-"guncel": "2026-12-13",
+"guncel": "2026-12-14",
 "haberler": [
+{
+"tarih": "2026-12-14",
+"kategori": "Duyuru",
+"baslik": "Kasım 2026 dahilde ve hariçte işleme izin belgesi listeleri yayımlandı",
+"ozet": "Resmi Gazete'nin 14 Aralık sayısında Kasım ayına ait D1, D3 ve H1 belge listeleri ile firma talebiyle ve resen iptal edilen dahilde işleme izin belgelerinin listeleri yer aldı.",
+"kaynak": "Bloomberg HT",
+"link": "https://www.bloomberght.com/resmi-gazete-de-bugun-14122026-3797561"
+},
+{
+"tarih": "2026-12-12",
+"kategori": "Duyuru",
+"baslik": "Bolat: İsrail ile ticaret 2 Mayıs 2024'ten beri tamamen durduruldu",
+"ozet": "Ticaret Bakanı Bolat, TBMM'deki bütçe görüşmelerinde İsrail ile ihracat, ithalat ve transit ticaretin tüm ürünlerde durdurulduğunu, gümrüklerin kapalı olduğunu ve resmi verilerin sıfır gösterdiğini söyledi.",
+"kaynak": "CNN Türk (AA)",
+"link": "https://www.cnnturk.com/turkiye/bakan-bolattan-israil-ile-ticaret-iddialarina-yanit-gumrukler-kapali-3505851"
+},
 {
 "tarih": "2026-12-12",
 "kategori": "Dış ticaret verisi",
@@ -26,12 +42,28 @@
 "link": "https://www.aa.com.tr/tr/ekonomi/pet-cips-ithalatinda-uygulanan-korunma-onlemi-3-yil-daha-devam-edecek/4155299"
 },
 {
+"tarih": "2026-12-11",
+"kategori": "Atama",
+"baslik": "Ticaret Bakanlığı gümrük birimlerinde üst düzey atamalar",
+"ozet": "11 Aralık tarihli Resmî Gazete'de yayımlanan atama kararlarıyla Gümrükler Genel Müdür Yardımcılığı ve Gümrükler Muhafaza Genel Müdür Yardımcılığı dahil Bakanlığın çeşitli birimlerine yeni görevlendirmeler yapıldı.",
+"kaynak": "Hakkari İlçesi Gazetesi",
+"link": "https://www.hakkariilsesigazetesi.com/hakkarinin-sinir-ticareti-acisindan-dikkat-ceken-atamalar"
+},
+{
 "tarih": "2026-12-10",
 "kategori": "Mevzuat",
 "baslik": "Gümrükte usulsüzlük cezası ve fazla çalışma ücretleri güncellendi",
 "ozet": "Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No: 219 Resmî Gazete'de yayımlandı. Usulsüzlük cezası 1.909 TL'ye yükseldi; ihracat işlemlerinde fazla çalışma ücreti 176 TL, diğer işlemlerde 415 TL olarak belirlendi.",
 "kaynak": "Resmî Gazete",
 "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-12.htm"
+},
+{
+"tarih": "2026-12-08",
+"kategori": "Dünyadan",
+"baslik": "Avustralya'dan Çin menşeli alüminyum kapı ve pencereye ek vergi",
+"ozet": "Avustralya, Çin çıkışlı alüminyum pencere ve kapı ithalatına yüzde 73,3'e varan oranlarda gümrük vergisi getirdi. Bu pazarda Türk üreticiler için rekabet koşulları değişebilir.",
+"kaynak": "Ticaret Bakanlığı",
+"link": "https://ticaret.gov.tr/"
 },
 {
 "tarih": "2026-12-04",
@@ -56,22 +88,6 @@
 "ozet": "Ticaret Bakanlığı, e-ihracat desteklerinin daha etkin kullanılması için yeni düzenlemeleri hayata geçirdi. Ayrıntılar Bakanlığın haftalık bülteninde yer alıyor.",
 "kaynak": "Ticaret Bakanlığı",
 "link": "https://ticaret.gov.tr/e-bulten"
-},
-{
-"tarih": "2026-12-08",
-"kategori": "Dünyadan",
-"baslik": "Avustralya'dan Çin menşeli alüminyum kapı ve pencereye ek vergi",
-"ozet": "Avustralya, Çin çıkışlı alüminyum pencere ve kapı ithalatına yüzde 73,3'e varan oranlarda gümrük vergisi getirdi. Bu pazarda Türk üreticiler için rekabet koşulları değişebilir.",
-"kaynak": "Ticaret Bakanlığı",
-"link": "https://ticaret.gov.tr/"
-},
-{
-"tarih": "2026-12-11",
-"kategori": "Atama",
-"baslik": "Ticaret Bakanlığı gümrük birimlerinde üst düzey atamalar",
-"ozet": "11 Aralık tarihli Resmî Gazete'de yayımlanan atama kararlarıyla Gümrükler Genel Müdür Yardımcılığı ve Gümrükler Muhafaza Genel Müdür Yardımcılığı dahil Bakanlığın çeşitli birimlerine yeni görevlendirmeler yapıldı.",
-"kaynak": "Hakkari İlçesi Gazetesi",
-"link": "https://www.hakkariilsesigazetesi.com/hakkarinin-sinir-ticareti-acisindan-dikkat-ceken-atamalar"
 }
 ]
 }
