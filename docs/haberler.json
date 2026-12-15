@@ -1,93 +1,109 @@
 {
-"guncel": "2026-12-14",
-"haberler": [
-{
-"tarih": "2026-12-14",
-"kategori": "Duyuru",
-"baslik": "Kasım 2026 dahilde ve hariçte işleme izin belgesi listeleri yayımlandı",
-"ozet": "Resmi Gazete'nin 14 Aralık sayısında Kasım ayına ait D1, D3 ve H1 belge listeleri ile firma talebiyle ve resen iptal edilen dahilde işleme izin belgelerinin listeleri yer aldı.",
-"kaynak": "Bloomberg HT",
-"link": "https://www.bloomberght.com/resmi-gazete-de-bugun-14122026-3797561"
-},
-{
-"tarih": "2026-12-12",
-"kategori": "Duyuru",
-"baslik": "Bolat: İsrail ile ticaret 2 Mayıs 2024'ten beri tamamen durduruldu",
-"ozet": "Ticaret Bakanı Bolat, TBMM'deki bütçe görüşmelerinde İsrail ile ihracat, ithalat ve transit ticaretin tüm ürünlerde durdurulduğunu, gümrüklerin kapalı olduğunu ve resmi verilerin sıfır gösterdiğini söyledi.",
-"kaynak": "CNN Türk (AA)",
-"link": "https://www.cnnturk.com/turkiye/bakan-bolattan-israil-ile-ticaret-iddialarina-yanit-gumrukler-kapali-3505851"
-},
-{
-"tarih": "2026-12-12",
-"kategori": "Dış ticaret verisi",
-"baslik": "Bolat: 12 aylık ihracat 287,7 milyar dolarla rekor, 32 il 1 milyar doları aştı",
-"ozet": "Ticaret Bakanı Bolat, TBMM'deki bütçe konuşmasında Kasım sonu itibarıyla yıllık mal ihracatının 287,7 milyar dolara ulaştığını açıkladı. Aynı dönemde ithalat 385,2 milyar dolar, ihracatın ithalatı karşılama oranı yüzde 74,8 oldu.",
-"kaynak": "Ekonomist (AA)",
-"link": "https://www.ekonomist.com.tr/ekonomi-haberleri/ticaret-bakani-omer-bolat-bu-yil-32-ilimiz-1-milyar-dolarin-uzerinde-ihracat-yapti-81874"
-},
-{
-"tarih": "2026-12-11",
-"kategori": "Dünyadan",
-"baslik": "Türkiye-Kanada serbest ticaret anlaşması müzakerelerinde ilk tur tamamlandı",
-"ozet": "Ankara'da yapılan ilk müzakere turunun ardından iki ülke, görüşmeleri 2027'de tüm başlıklarda sürdürme kararı aldı. Türkiye ile Kanada arasındaki ticaret hacmi 2025'te yaklaşık 2,8 milyar dolar oldu.",
-"kaynak": "Alomaliye",
-"link": "https://www.alomaliye.com/2026/12/11/turkiye-kanada-serbest-ticaret-gorusmelerinde-ilk-tur-tamamlandi/"
-},
-{
-"tarih": "2026-12-11",
-"kategori": "Mevzuat",
-"baslik": "PET cips ithalatında korunma önlemi üç yıl daha uzatıldı",
-"ozet": "Resmi Gazete'deki Cumhurbaşkanı Kararı ile PET cips ithalatındaki ek mali yükümlülük 13 Aralık 2026'dan itibaren üç yıl sürecek; tutar kg başına 0,048 dolardan kademeli olarak 0,044 dolara inecek. Muaf menşeler için 10.926 tonluk tarife kontenjanı açıldı.",
-"kaynak": "Anadolu Ajansı",
-"link": "https://www.aa.com.tr/tr/ekonomi/pet-cips-ithalatinda-uygulanan-korunma-onlemi-3-yil-daha-devam-edecek/4155299"
-},
-{
-"tarih": "2026-12-11",
-"kategori": "Atama",
-"baslik": "Ticaret Bakanlığı gümrük birimlerinde üst düzey atamalar",
-"ozet": "11 Aralık tarihli Resmî Gazete'de yayımlanan atama kararlarıyla Gümrükler Genel Müdür Yardımcılığı ve Gümrükler Muhafaza Genel Müdür Yardımcılığı dahil Bakanlığın çeşitli birimlerine yeni görevlendirmeler yapıldı.",
-"kaynak": "Hakkari İlçesi Gazetesi",
-"link": "https://www.hakkariilsesigazetesi.com/hakkarinin-sinir-ticareti-acisindan-dikkat-ceken-atamalar"
-},
-{
-"tarih": "2026-12-10",
-"kategori": "Mevzuat",
-"baslik": "Gümrükte usulsüzlük cezası ve fazla çalışma ücretleri güncellendi",
-"ozet": "Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No: 219 Resmî Gazete'de yayımlandı. Usulsüzlük cezası 1.909 TL'ye yükseldi; ihracat işlemlerinde fazla çalışma ücreti 176 TL, diğer işlemlerde 415 TL olarak belirlendi.",
-"kaynak": "Resmî Gazete",
-"link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-12.htm"
-},
-{
-"tarih": "2026-12-08",
-"kategori": "Dünyadan",
-"baslik": "Avustralya'dan Çin menşeli alüminyum kapı ve pencereye ek vergi",
-"ozet": "Avustralya, Çin çıkışlı alüminyum pencere ve kapı ithalatına yüzde 73,3'e varan oranlarda gümrük vergisi getirdi. Bu pazarda Türk üreticiler için rekabet koşulları değişebilir.",
-"kaynak": "Ticaret Bakanlığı",
-"link": "https://ticaret.gov.tr/"
-},
-{
-"tarih": "2026-12-04",
-"kategori": "Denetim",
-"baslik": "Sonradan kontrol yönetmeliği değişti: denetimlerde veri analitiği dönemi",
-"ozet": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliği'nde değişiklik yapıldı. Bakanlık, yılın ilk 11 ayında geçmiş işlemlere yönelik denetimlerde 18,6 milyar TL ek tahakkuk ve ceza kararı alındığını açıkladı.",
-"kaynak": "Manşet Haber",
-"link": "https://mansethaber.com/haber/ticaret-bakanligi-2026-yili-dis-ticaret-denetim-sonuclarini-acikladi"
-},
-{
-"tarih": "2026-12-03",
-"kategori": "Dış ticaret verisi",
-"baslik": "Kasım'da ihracat yüzde 9,1 arttı",
-"ozet": "Kasım 2026'da ihracat geçen yılın aynı ayına göre yüzde 9,1 artışla 24,56 milyar dolar, ithalat yüzde 14,7 artışla 34,99 milyar dolar oldu. En çok ihracat yapılan ülke Almanya.",
-"kaynak": "Yeni Mesaj",
-"link": "https://www.yenimesaj.com.tr/dis-ticaret-alarm-veriyor-H1623322.htm"
-},
-{
-"tarih": "2026-12-01",
-"kategori": "Destek",
-"baslik": "E-ihracat desteklerinde yeni düzenlemeler",
-"ozet": "Ticaret Bakanlığı, e-ihracat desteklerinin daha etkin kullanılması için yeni düzenlemeleri hayata geçirdi. Ayrıntılar Bakanlığın haftalık bülteninde yer alıyor.",
-"kaynak": "Ticaret Bakanlığı",
-"link": "https://ticaret.gov.tr/e-bulten"
-}
-]
+  "guncel": "2026-12-15",
+  "haberler": [
+    {
+      "tarih": "2026-12-15",
+      "kategori": "Mevzuat",
+      "baslik": "Gümrük işlemleri tebliğine Tekirdağ ve Marmaraereğlisi gümrük müdürlükleri eklendi",
+      "ozet": "Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No: 102'yi değiştiren Seri No: 220 tebliğ yayımlandı. Tekirdağ ve Marmaraereğlisi gümrük müdürlükleri listeye eklendi; değişiklik yayım tarihinde yürürlüğe girdi.",
+      "kaynak": "Ekotürk",
+      "link": "https://ekoturk.com/ekonomi-verileri/resmi-gazetede-bugun-hazine-tasinmazlari-sebze-ve-meyve-ticareti-ile-gumruk-islemlerine-yeni-duzenleme"
+    },
+    {
+      "tarih": "2026-12-14",
+      "kategori": "Duyuru",
+      "baslik": "Kasım 2026 dahilde ve hariçte işleme izin belgesi listeleri yayımlandı",
+      "ozet": "Resmi Gazete'nin 14 Aralık sayısında Kasım ayına ait D1, D3 ve H1 belge listeleri ile firma talebiyle ve resen iptal edilen dahilde işleme izin belgelerinin listeleri yer aldı.",
+      "kaynak": "Bloomberg HT",
+      "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-14122026-3797561"
+    },
+    {
+      "tarih": "2026-12-13",
+      "kategori": "Mevzuat",
+      "baslik": "ÖTV (III) sayılı listedeki bazı mallar için asgari maktu vergi yeniden belirlendi",
+      "ozet": "12129 sayılı Cumhurbaşkanı Kararı ile ÖTV Kanunu'na ekli (III) sayılı listenin (A) cetvelindeki bazı mallara uygulanacak asgari maktu vergi tutarları yeniden belirlendi. İthalatta da uygulanan tutarlar için kararın ekine bakılmalı.",
+      "kaynak": "Bloomberg HT",
+      "link": "https://bloomberght.com/resmi-gazete-de-bugun-13122026-3797548"
+    },
+    {
+      "tarih": "2026-12-12",
+      "kategori": "Duyuru",
+      "baslik": "Bolat: İsrail ile ticaret 2 Mayıs 2024'ten beri tamamen durduruldu",
+      "ozet": "Ticaret Bakanı Bolat, TBMM'deki bütçe görüşmelerinde İsrail ile ihracat, ithalat ve transit ticaretin tüm ürünlerde durdurulduğunu, gümrüklerin kapalı olduğunu ve resmi verilerin sıfır gösterdiğini söyledi.",
+      "kaynak": "CNN Türk (AA)",
+      "link": "https://www.cnnturk.com/turkiye/bakan-bolattan-israil-ile-ticaret-iddialarina-yanit-gumrukler-kapali-3505851"
+    },
+    {
+      "tarih": "2026-12-12",
+      "kategori": "Dış ticaret verisi",
+      "baslik": "Bolat: 12 aylık ihracat 287,7 milyar dolarla rekor, 32 il 1 milyar doları aştı",
+      "ozet": "Ticaret Bakanı Bolat, TBMM'deki bütçe konuşmasında Kasım sonu itibarıyla yıllık mal ihracatının 287,7 milyar dolara ulaştığını açıkladı. Aynı dönemde ithalat 385,2 milyar dolar, ihracatın ithalatı karşılama oranı yüzde 74,8 oldu.",
+      "kaynak": "Ekonomist (AA)",
+      "link": "https://www.ekonomist.com.tr/ekonomi-haberleri/ticaret-bakani-omer-bolat-bu-yil-32-ilimiz-1-milyar-dolarin-uzerinde-ihracat-yapti-81874"
+    },
+    {
+      "tarih": "2026-12-11",
+      "kategori": "Dünyadan",
+      "baslik": "Türkiye-Kanada serbest ticaret anlaşması müzakerelerinde ilk tur tamamlandı",
+      "ozet": "Ankara'da yapılan ilk müzakere turunun ardından iki ülke, görüşmeleri 2027'de tüm başlıklarda sürdürme kararı aldı. Türkiye ile Kanada arasındaki ticaret hacmi 2025'te yaklaşık 2,8 milyar dolar oldu.",
+      "kaynak": "Alomaliye",
+      "link": "https://www.alomaliye.com/2026/12/11/turkiye-kanada-serbest-ticaret-gorusmelerinde-ilk-tur-tamamlandi/"
+    },
+    {
+      "tarih": "2026-12-11",
+      "kategori": "Mevzuat",
+      "baslik": "PET cips ithalatında korunma önlemi üç yıl daha uzatıldı",
+      "ozet": "Resmi Gazete'deki Cumhurbaşkanı Kararı ile PET cips ithalatındaki ek mali yükümlülük 13 Aralık 2026'dan itibaren üç yıl sürecek; tutar kg başına 0,048 dolardan kademeli olarak 0,044 dolara inecek. Muaf menşeler için 10.926 tonluk tarife kontenjanı açıldı.",
+      "kaynak": "Anadolu Ajansı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/pet-cips-ithalatinda-uygulanan-korunma-onlemi-3-yil-daha-devam-edecek/4155299"
+    },
+    {
+      "tarih": "2026-12-11",
+      "kategori": "Atama",
+      "baslik": "Ticaret Bakanlığı gümrük birimlerinde üst düzey atamalar",
+      "ozet": "11 Aralık tarihli Resmî Gazete'de yayımlanan atama kararlarıyla Gümrükler Genel Müdür Yardımcılığı ve Gümrükler Muhafaza Genel Müdür Yardımcılığı dahil Bakanlığın çeşitli birimlerine yeni görevlendirmeler yapıldı.",
+      "kaynak": "Hakkari İlçesi Gazetesi",
+      "link": "https://www.hakkariilsesigazetesi.com/hakkarinin-sinir-ticareti-acisindan-dikkat-ceken-atamalar"
+    },
+    {
+      "tarih": "2026-12-10",
+      "kategori": "Mevzuat",
+      "baslik": "Gümrükte usulsüzlük cezası ve fazla çalışma ücretleri güncellendi",
+      "ozet": "Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No: 219 Resmî Gazete'de yayımlandı. Usulsüzlük cezası 1.909 TL'ye yükseldi; ihracat işlemlerinde fazla çalışma ücreti 176 TL, diğer işlemlerde 415 TL olarak belirlendi.",
+      "kaynak": "Resmî Gazete",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-12.htm"
+    },
+    {
+      "tarih": "2026-12-08",
+      "kategori": "Dünyadan",
+      "baslik": "Avustralya'dan Çin menşeli alüminyum kapı ve pencereye ek vergi",
+      "ozet": "Avustralya, Çin çıkışlı alüminyum pencere ve kapı ithalatına yüzde 73,3'e varan oranlarda gümrük vergisi getirdi. Bu pazarda Türk üreticiler için rekabet koşulları değişebilir.",
+      "kaynak": "Ticaret Bakanlığı",
+      "link": "https://ticaret.gov.tr/"
+    },
+    {
+      "tarih": "2026-12-04",
+      "kategori": "Denetim",
+      "baslik": "Sonradan kontrol yönetmeliği değişti: denetimlerde veri analitiği dönemi",
+      "ozet": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliği'nde değişiklik yapıldı. Bakanlık, yılın ilk 11 ayında geçmiş işlemlere yönelik denetimlerde 18,6 milyar TL ek tahakkuk ve ceza kararı alındığını açıkladı.",
+      "kaynak": "Manşet Haber",
+      "link": "https://mansethaber.com/haber/ticaret-bakanligi-2026-yili-dis-ticaret-denetim-sonuclarini-acikladi"
+    },
+    {
+      "tarih": "2026-12-03",
+      "kategori": "Dış ticaret verisi",
+      "baslik": "Kasım'da ihracat yüzde 9,1 arttı",
+      "ozet": "Kasım 2026'da ihracat geçen yılın aynı ayına göre yüzde 9,1 artışla 24,56 milyar dolar, ithalat yüzde 14,7 artışla 34,99 milyar dolar oldu. En çok ihracat yapılan ülke Almanya.",
+      "kaynak": "Yeni Mesaj",
+      "link": "https://www.yenimesaj.com.tr/dis-ticaret-alarm-veriyor-H1623322.htm"
+    },
+    {
+      "tarih": "2026-12-01",
+      "kategori": "Destek",
+      "baslik": "E-ihracat desteklerinde yeni düzenlemeler",
+      "ozet": "Ticaret Bakanlığı, e-ihracat desteklerinin daha etkin kullanılması için yeni düzenlemeleri hayata geçirdi. Ayrıntılar Bakanlığın haftalık bülteninde yer alıyor.",
+      "kaynak": "Ticaret Bakanlığı",
+      "link": "https://ticaret.gov.tr/e-bulten"
+    }
+  ]
 }
