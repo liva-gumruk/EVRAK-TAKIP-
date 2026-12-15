@@ -701,6 +701,7 @@ const stage = $('#s3stage');
 if (!window.THREE) {
   stage.insertAdjacentHTML('beforeend', '<p class="err">3D sahne bu tarayıcıda açılamadı.</p>');
 } else {
+try {
 const T = THREE;
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -1023,9 +1024,9 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+} catch (err) { stage.insertAdjacentHTML('beforeend', '<p class="err">3D sahne açılamadı: ' + String(err && err.message || err).replace(/[<>&]/g, '') + '</p>'); }
 }
 }
-
 </script>
 <script>
 {
