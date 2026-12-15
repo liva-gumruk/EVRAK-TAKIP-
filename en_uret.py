@@ -1,8 +1,8 @@
-# docs/index.html (Türkçe) değiştiğinde çalıştırın: python3 en_uret.py -> docs/en.html (İngilizce) yeniden üretilir
+# sayfa_uret.py tarafından çağrılır: site_kaynak.html (Türkçe, tam) -> en_kaynak.html (İngilizce, tam)
 import re,sys
 import os
 KOK=os.path.dirname(os.path.abspath(__file__))
-SRC=os.path.join(KOK,'docs','index.html'); DST=os.path.join(KOK,'docs','en.html')
+SRC=os.path.join(KOK,'site_kaynak.html'); DST=os.path.join(KOK,'en_kaynak.html')
 s=open(SRC,encoding='utf-8').read()
 def rep(a,b,n=1):
     global s

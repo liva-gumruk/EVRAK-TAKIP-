@@ -4,7 +4,7 @@
     <loc>https://www.livagumrukleme.net/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.livagumrukleme.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.livagumrukleme.net/en.html"/>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,6 +13,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.livagumrukleme.net/en.html"/>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.livagumrukleme.net/bolu.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.livagumrukleme.net/bolu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.livagumrukleme.net/en-bolu.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.livagumrukleme.net/en-bolu.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.livagumrukleme.net/bolu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.livagumrukleme.net/en-bolu.html"/>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.livagumrukleme.net/kvkk.html</loc>
