@@ -13,6 +13,7 @@
 <meta name="theme-color" content="#003f44">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600;700&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem('liva-tema')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name=theme-color]');if(m&&t==='dark')m.content='#04191b'})()</script>
 <style>
 :root{--pet:#003f44;--tur-d:#00777a;--org:#e4572e;--zem:#f0f7f7;--ink:#0e1a1b;--mut:#465b5d;--line:#d4e4e4}
 *{box-sizing:border-box;min-width:0}
@@ -37,11 +38,20 @@ ul{padding-left:22px}li{margin:4px 0}
 @media(max-width:520px){.kv{grid-template-columns:minmax(0,1fr);gap:0}.kv b{margin-bottom:8px}}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-size:14px}
 </style>
+<style>
+.tema{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:transparent;color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.tema:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.tema svg{width:20px;height:20px;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.tema .ay{display:none}
+:root[data-theme=dark] .tema .gunes{display:none}
+:root[data-theme=dark] .tema .ay{display:block}
+.tema:active svg{transform:rotate(-40deg) scale(.9)}
+html.tema-gecis,html.tema-gecis *{transition:background-color .35s ease,color .35s ease,border-color .35s ease!important}
+</style>
 </head>
 <body>
-<header><div class="w"><a href="./" aria-label="Ana sayfa"><img src="logo/liva-logo-beyaz.svg" alt="Liva Gümrükleme"></a><a class="g" href="./">Ana sayfaya dön</a></div></header>
+<header><div class="w"><a href="./" aria-label="Ana sayfa"><img src="logo/liva-logo-beyaz.svg" alt="Liva Gümrükleme"></a><a class="g" href="./">Ana sayfaya dön</a><button class="tema" type="button" aria-label="Koyu temaya geç" aria-pressed="false"><svg class="gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button></div></header>
 <main><div class="w">
-<span class="ey">Kişisel verilerin korunması</span>
 <h1>KVKK Aydınlatma Metni</h1>
 <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca, web sitemizi kullanan ziyaretçilerimizi, müşterilerimizi ve ofisimizden evrak teslim alan kişileri kişisel verilerinin nasıl işlendiği konusunda bilgilendirmek için hazırlanmıştır.</p>
 
@@ -95,5 +105,19 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-siz
 </div></main>
 <footer><div class="w">© <span id="yil">2026</span> Liva Dış Ticaret ve Lojistik Ltd. Şti. · <a href="./">Ana sayfa</a></div></footer>
 <script>{const y=document.getElementById('yil');if(y)y.textContent=new Date().getFullYear()}</script>
+<style>
+:root[data-theme=dark]{color-scheme:dark;--zem:#0b2629;--ink:#e3f1f2;--mut:#a3c2c4;--line:#1f4a4e;--tur-d:#4fd3df}
+:root[data-theme=dark] body{background:#071b1d}
+:root[data-theme=dark] header{background:#04191b}
+:root[data-theme=dark] h1,:root[data-theme=dark] h2{color:#9ff0f6}
+:root[data-theme=dark] p,:root[data-theme=dark] li{color:#cfe3e4}
+:root[data-theme=dark] ::selection{background:#00777a;color:#fff}
+header .w .g{margin-left:auto}
+</style>
+<script>(function(){var L=["Koyu temaya geç","Açık temaya geç"],r=document.documentElement,b=document.querySelectorAll('.tema'),m=document.querySelector('meta[name=theme-color]');
+function yaz(t){b.forEach(function(x){x.setAttribute('aria-pressed',t==='dark');x.setAttribute('aria-label',L[t==='dark'?1:0])});if(m)m.content=t==='dark'?'#04191b':'#003f44'}
+function ayarla(t,kaydet){r.classList.add('tema-gecis');r.dataset.theme=t;yaz(t);if(kaydet){try{localStorage.setItem('liva-tema',t)}catch(e){}}setTimeout(function(){r.classList.remove('tema-gecis')},400)}
+yaz(r.dataset.theme);b.forEach(function(x){x.addEventListener('click',function(){ayarla(r.dataset.theme==='dark'?'light':'dark',true)})});
+var q=matchMedia('(prefers-color-scheme: dark)');q.addEventListener&&q.addEventListener('change',function(e){var k;try{k=localStorage.getItem('liva-tema')}catch(x){}if(!k)ayarla(e.matches?'dark':'light',false)})})()</script>
 </body>
 </html>

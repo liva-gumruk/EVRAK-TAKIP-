@@ -14,6 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="Liva Evrak">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600;700&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem('liva-tema')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name=theme-color]');if(m&&t==='dark')m.content='#04191b'})()</script>
 <style>
 :root{color-scheme:light;--pet:#003f44;--tur:#00abbd;--acik:#7fe6ef;--tur-d:#00777a;--org:#e4572e;--zem:#f0f7f7;--ink:#0e1a1b;--mut:#465b5d;--line:#d4e4e4;--ok:#1d6b52;--okz:#e6f6f2;--bz:#b23a14;--bzz:#fff1ec}
 *{box-sizing:border-box;min-width:0}
@@ -57,11 +58,21 @@ dialog::backdrop{background:#000b}dialog h2{color:var(--pet);font-size:22px}
 footer{color:var(--mut);font-size:14px;padding:18px 0 40px}
 @media(max-width:760px){.bas{display:none}.row{grid-template-columns:minmax(0,1fr) auto}.row>:nth-child(3),.row>:nth-child(4){grid-column:1/-1}.ozet b{font-size:28px}}
 </style>
+<style>
+.tema{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:transparent;color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.tema:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.tema svg{width:20px;height:20px;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.tema .ay{display:none}
+:root[data-theme=dark] .tema .gunes{display:none}
+:root[data-theme=dark] .tema .ay{display:block}
+.tema:active svg{transform:rotate(-40deg) scale(.9)}
+html.tema-gecis,html.tema-gecis *{transition:background-color .35s ease,color .35s ease,border-color .35s ease!important}
+</style>
 </head>
 <body>
 <header><div class="wrap">
   <img src="../logo/liva-logo-beyaz.svg" alt="Liva Gümrükleme">
-  <div><h1>Antrepo Evrak Listesi</h1><p id="up">Yükleniyor…</p></div>
+  <div><h1>Antrepo Evrak Listesi</h1><p id="up">Yükleniyor…</p></div><button class="tema" type="button" aria-label="Koyu temaya geç" aria-pressed="false"><svg class="gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button>
 </div></header>
 <main class="wrap">
   <p class="eski" id="eski" hidden></p>
@@ -130,5 +141,22 @@ setInterval(()=>{if(!document.hidden&&!$('dlg').open)yukle()},10*60e3);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-son>5*60e3&&!$('dlg').open)yukle()});
 }
 </script>
+<style>
+:root[data-theme=dark]{color-scheme:dark;--zem:#071b1d;--ink:#e3f1f2;--mut:#a3c2c4;--line:#1f4a4e;--okz:#123d33;--ok:#8fe0c0;--bzz:#3a1d14;--bz:#ffb199;--kart:#0f2f32;--baslik:#9ff0f6}
+:root[data-theme=dark] ::selection{background:#00777a;color:#fff}
+:root[data-theme=dark] header,:root[data-theme=dark] .bas{background:#04191b}
+:root[data-theme=dark] .ozet button,:root[data-theme=dark] .ara,:root[data-theme=dark] #list,:root[data-theme=dark] input,:root[data-theme=dark] select,:root[data-theme=dark] dialog{background:var(--kart);color:var(--ink)}
+:root[data-theme=dark] .row:nth-child(even){background:#0c2a2d}
+:root[data-theme=dark] .ozet b,:root[data-theme=dark] dialog h2,:root[data-theme=dark] .fb{color:var(--baslik)}
+:root[data-theme=dark] .ozet [aria-pressed=true]{background:#00777a;border-color:#4fd3df;color:#fff}
+:root[data-theme=dark] .ozet [aria-pressed=true] b{color:#fff}
+:root[data-theme=dark] .eski{border-color:#6a3420}
+:root[data-theme=dark] .pic img{filter:brightness(.92)}
+</style>
+<script>(function(){var L=["Koyu temaya geç","Açık temaya geç"],r=document.documentElement,b=document.querySelectorAll('.tema'),m=document.querySelector('meta[name=theme-color]');
+function yaz(t){b.forEach(function(x){x.setAttribute('aria-pressed',t==='dark');x.setAttribute('aria-label',L[t==='dark'?1:0])});if(m)m.content=t==='dark'?'#04191b':'#003f44'}
+function ayarla(t,kaydet){r.classList.add('tema-gecis');r.dataset.theme=t;yaz(t);if(kaydet){try{localStorage.setItem('liva-tema',t)}catch(e){}}setTimeout(function(){r.classList.remove('tema-gecis')},400)}
+yaz(r.dataset.theme);b.forEach(function(x){x.addEventListener('click',function(){ayarla(r.dataset.theme==='dark'?'light':'dark',true)})});
+var q=matchMedia('(prefers-color-scheme: dark)');q.addEventListener&&q.addEventListener('change',function(e){var k;try{k=localStorage.getItem('liva-tema')}catch(x){}if(!k)ayarla(e.matches?'dark':'light',false)})})()</script>
 </body>
 </html>

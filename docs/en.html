@@ -26,6 +26,7 @@
 <meta name="theme-color" content="#003f44">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600;700&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem('liva-tema')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name=theme-color]');if(m&&t==='dark')m.content='#04191b'})()</script>
 <style>
 /* VOICE  kendinden emin, köklü bir Erenköy gümrük müşavirliği; 2009'dan beri sahada
    IDEA   liman manifestosu: koyu petrol bant, turkuaz yıldız işareti, konteyner turuncusu vurgu
@@ -47,6 +48,16 @@ a{color:var(--tur-d)}
 svg{overflow:hidden}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<style>
+.tema{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:transparent;color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.tema:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.tema svg{width:20px;height:20px;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.tema .ay{display:none}
+:root[data-theme=dark] .tema .gunes{display:none}
+:root[data-theme=dark] .tema .ay{display:block}
+.tema:active svg{transform:rotate(-40deg) scale(.9)}
+html.tema-gecis,html.tema-gecis *{transition:background-color .35s ease,color .35s ease,border-color .35s ease!important}
+</style>
 </head>
 <body>
 
@@ -63,7 +74,7 @@ svg{overflow:hidden}
 <header class="nav"><div class="wrap">
   <button class="mb" id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="anaMenu"><span></span><span></span><span></span></button>
   <a href="#" aria-label="Liva Customs home"><img src="logo/liva-logo-beyaz.svg" alt="Liva Gümrükleme"></a>
-  <nav aria-label="Main menu" id="anaMenu"><a href="#hakkimizda">About</a><a href="#hizmetler">Services</a><a href="#bolu">Bolu Depot</a><a href="#ofis">Office</a><a href="#iletisim">Contact</a><a class="dil" href="./" lang="tr" hreflang="tr">TR</a><a class="c" href="#sorgu"><span class="uz">Track Documents</span><span class="ks">Track</span></a></nav>
+  <nav aria-label="Main menu" id="anaMenu"><a href="#hakkimizda">About</a><a href="#hizmetler">Services</a><a href="#bolu">Bolu Depot</a><a href="#ofis">Office</a><a href="#iletisim">Contact</a><a class="dil" href="./" lang="tr" hreflang="tr">TR</a><a class="c" href="#sorgu"><span class="uz">Track Documents</span><span class="ks">Track</span></a><button class="tema" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button></nav>
 </div></header>
 
 <style>
@@ -119,7 +130,6 @@ svg{overflow:hidden}
 <section class="hero">
   <div class="wrap">
     <div class="acilis">
-      <span class="eyebrow">Since 2009 · Erenköy Customs, Istanbul</span>
       <h1>Import and export <span>clearance at Erenköy.</span></h1>
       <p class="lead">Liva Customs has been registered at Erenköy Customs since 2009. We prepare and register your declarations and follow inspections and NCTS T1 on site at the customs office. Documents sent by the bonded warehouse are logged and kept at our office until they are collected.</p>
       <div class="acts"><a class="btn o" href="#sorgu">Track My Documents</a><a class="btn w" href="#iletisim">Request a Quote</a></div>
@@ -171,7 +181,6 @@ svg{overflow:hidden}
 </style>
 <section class="band alt" id="hakkimizda"><div class="wrap grid2">
   <div class="ab">
-    <span class="eyebrow">About us</span>
     <h2>Registered at Erenköy Customs since 2009</h2>
     <p style="margin-top:20px">Liva Dış Ticaret ve Lojistik started customs brokerage in 2009. Once a shipment's customs work comes to us, we follow it until release or exit.</p>
     <p>Registered at Erenköy Customs, one of the busiest customs offices on Istanbul's Asian side, we follow import and export declarations, inspections and controls, transit documents and warehouse procedures on site every day. We check changes to customs and foreign trade legislation every day.</p>
@@ -198,7 +207,6 @@ svg{overflow:hidden}
 .card.one{background:var(--pet);color:#fff;border-color:var(--pet)}.card.one h3{color:#fff}.card.one p{color:#cfeef1}.card.one .ic{background:rgba(255,255,255,.1)}
 </style>
 <section class="band" id="hizmetler"><div class="wrap">
-  <span class="eyebrow">Our services</span>
   <h2>Customs services we handle at Erenköy</h2>
   <p class="sub">One team handles customs for your road, sea, air and rail shipments, inbound and outbound.</p>
   <div class="cards">
@@ -242,7 +250,6 @@ svg{overflow:hidden}
 </style>
 <section class="band bolu" id="bolu"><div class="wrap grid2">
   <div>
-    <span class="eyebrow">Bolu Customs · Our temporary storage facility</span>
     <h2>Our own temporary storage in Bolu: Star Geçici Depolama</h2>
     <p class="sub" style="margin-bottom:24px">Liva operates Star Geçici Depolama, a temporary storage facility under Bolu Customs. Your cargo waits in Bolu under customs supervision. One team handles unloading, storage and customs.</p>
     <ul>
@@ -270,7 +277,6 @@ svg{overflow:hidden}
 @media(max-width:900px){.adim{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.adim{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band alt"><div class="wrap">
-  <span class="eyebrow">How we work</span>
   <h2>Customs clearance in four steps</h2>
   <p class="sub">We let you know when each step is done.</p>
   <div class="adim">
@@ -294,7 +300,6 @@ svg{overflow:hidden}
   <div class="grid2">
     <div class="kayan" data-ad="Ofis" data-r='[["foto/ofis.jpg","Liva Customs office","Ziyabey İş Merkezi No: 8 Daire: 3 · Ataşehir"],["foto/ofis-cephe.jpg","Our office building","Ataşehir / Istanbul","64% 50%"],["foto/ofis-tabela.jpg","Liva Nakliyat &amp; Gümrükleme","Tel: +90 216 456 68 90 · Mobile: +90 535 636 24 27"]]'></div>
     <div id="iletisim">
-      <span class="eyebrow">Our office and contact</span>
       <h2>Minutes from Erenköy Customs</h2>
       <p class="adr">Atatürk Mahallesi, Sülün Caddesi, Eylül Sokak<br>Ziyabey İş Merkezi No: 8 Daire: 3<br>Ataşehir / İstanbul</p>
       <div class="kv" id="kv"></div>
@@ -589,5 +594,39 @@ $('sonuc').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const x
   D.querySelectorAll('img').forEach(i=>i.onclick=()=>i.classList.toggle('big'));$('kapat').onclick=()=>D.close();D.showModal()};
 }
 </script>
+<style>
+/* TEMA  açık: beyaz zemin, petrol başlıklar. koyu: gece limanı; derin petrol zemin, açık turkuaz başlıklar, turuncu aynen kalır */
+:root[data-theme=dark]{color-scheme:dark;--bg:#071b1d;--zem:#0b2629;--kart:#0f2f32;--line:#1f4a4e;--ink:#e3f1f2;--mut:#a3c2c4;--baslik:#9ff0f6;--tur-d:#4fd3df;--yesil-z:#123d33;--yesil:#8fe0c0;--org-z:#3a1d14;--org-y:#ffb199}
+:root[data-theme=dark] body{background:var(--bg);color:var(--ink)}
+:root[data-theme=dark] a{color:var(--tur-d)}
+:root[data-theme=dark] ::selection{background:#00777a;color:#fff}
+:root[data-theme=dark] .nav,:root[data-theme=dark] footer{background:#04191b}
+:root[data-theme=dark] .hero{background:linear-gradient(160deg,#04191b 0%,#06292c 60%,#0a3a3e 100%)}
+:root[data-theme=dark] .say,:root[data-theme=dark] .bolu{background:#06292c}
+:root[data-theme=dark] .q,:root[data-theme=dark] .deger div,:root[data-theme=dark] .card,:root[data-theme=dark] .adim div,:root[data-theme=dark] .hb,:root[data-theme=dark] .flt button,:root[data-theme=dark] dialog{background:var(--kart);color:var(--ink);border-color:var(--line)}
+:root[data-theme=dark] .q{box-shadow:0 28px 70px rgba(0,0,0,.55)}
+:root[data-theme=dark] .q h2,:root[data-theme=dark] .band h2,:root[data-theme=dark] .deger b,:root[data-theme=dark] .card h3,:root[data-theme=dark] .adim b,:root[data-theme=dark] dialog h3,:root[data-theme=dark] .hb h3,:root[data-theme=dark] .flt button{color:var(--baslik)}
+:root[data-theme=dark] .bolu h2,:root[data-theme=dark] .card.one h3{color:#fff}
+:root[data-theme=dark] .card.one{background:linear-gradient(165deg,#0a3a3e,#06292c);border-color:#1f4a4e}
+:root[data-theme=dark] .flt button[aria-pressed="true"]{background:var(--tur-d);border-color:var(--tur-d);color:#04191b}
+:root[data-theme=dark] .q input{background:#0a2427;color:var(--ink);border-color:var(--line)}
+:root[data-theme=dark] .q input::placeholder{color:#7f9ea0}
+:root[data-theme=dark] .s.ok,:root[data-theme=dark] .tey{background:var(--yesil-z);color:var(--yesil)}
+:root[data-theme=dark] .s.ofis,:root[data-theme=dark] .hb .kat.mevzuat,:root[data-theme=dark] .deger div:nth-child(2) i,:root[data-theme=dark] .deger div:nth-child(3) i{background:var(--org-z);color:var(--org-y)}
+:root[data-theme=dark] .r .fb{background:var(--zem);color:var(--baslik);border-color:var(--line)}
+:root[data-theme=dark] .card:hover,:root[data-theme=dark] .deger div:hover,:root[data-theme=dark] .hb:hover{border-color:#2f6a6f}
+:root[data-theme=dark] .adim::before{border-top-color:#2f6a6f}
+:root[data-theme=dark] .cta{background:linear-gradient(120deg,#c8461f,#a8360f)}
+:root[data-theme=dark] .cta .btn{background:#071b1d;color:#ffb199}
+:root[data-theme=dark] .map iframe{filter:invert(.9) hue-rotate(180deg) saturate(.7)}
+:root[data-theme=dark] .qg li::before{background-color:var(--yesil-z)}
+:root[data-theme=dark] .btn.t{background:#4fd3df;color:#04191b}
+:root[data-theme=dark] .btn.t:hover{background:#7fe6ef}
+</style>
+<script>(function(){var L=["Switch to dark theme","Switch to light theme"],r=document.documentElement,b=document.querySelectorAll('.tema'),m=document.querySelector('meta[name=theme-color]');
+function yaz(t){b.forEach(function(x){x.setAttribute('aria-pressed',t==='dark');x.setAttribute('aria-label',L[t==='dark'?1:0])});if(m)m.content=t==='dark'?'#04191b':'#003f44'}
+function ayarla(t,kaydet){r.classList.add('tema-gecis');r.dataset.theme=t;yaz(t);if(kaydet){try{localStorage.setItem('liva-tema',t)}catch(e){}}setTimeout(function(){r.classList.remove('tema-gecis')},400)}
+yaz(r.dataset.theme);b.forEach(function(x){x.addEventListener('click',function(){ayarla(r.dataset.theme==='dark'?'light':'dark',true)})});
+var q=matchMedia('(prefers-color-scheme: dark)');q.addEventListener&&q.addEventListener('change',function(e){var k;try{k=localStorage.getItem('liva-tema')}catch(x){}if(!k)ayarla(e.matches?'dark':'light',false)})})()</script>
 </body>
 </html>
