@@ -49,6 +49,7 @@ input:focus,select:focus{border-color:var(--tur);outline:none}
 .s.ok{background:var(--okz);color:var(--ok)}.s.bz{background:var(--bzz);color:var(--bz)}
 .fb{font:inherit;font-size:14px;font-weight:600;color:var(--pet);background:var(--zem);border:1px solid var(--line);border-radius:6px;min-height:40px;padding:6px 12px;margin-top:6px;cursor:pointer}
 .bos{padding:36px 16px;color:var(--mut)}
+.eski{background:var(--bzz);color:var(--bz);border:1px solid #f3c9b8;border-radius:10px;padding:10px 14px;margin:14px 0 0;font-size:15px}
 dialog{width:min(900px,calc(100vw - 20px));max-height:92vh;overflow:auto;border:0;border-radius:12px;padding:18px}
 dialog::backdrop{background:#000b}dialog h2{color:var(--pet);font-size:22px}
 .pic{margin:12px 0;border:1px solid var(--line);overflow:auto;max-height:70vh}.pic img{display:block;width:100%;cursor:zoom-in}.pic img.big{width:230%;max-width:none;cursor:zoom-out}
@@ -63,6 +64,7 @@ footer{color:var(--mut);font-size:14px;padding:18px 0 40px}
   <div><h1>Antrepo Evrak Listesi</h1><p id="up">Yükleniyor…</p></div>
 </div></header>
 <main class="wrap">
+  <p class="eski" id="eski" hidden></p>
   <div class="ozet" id="ozet"></div>
   <div class="ara">
     <label class="q">Firma veya plaka ara<input id="q" type="search" placeholder="Örn. NOBEL ya da 34 HMG 810" autocomplete="off"></label>
@@ -72,7 +74,7 @@ footer{color:var(--mut);font-size:14px;padding:18px 0 40px}
   <p class="bilgi" id="say"></p>
   <div id="list"><p class="bos">Yükleniyor…</p></div>
 </main>
-<footer class="wrap">Liva Dış Ticaret ve Lojistik · 0216 456 68 90 · Bu liste gün içinde belli saatlerde güncellenir. Bu sayfa yalnızca antrepo içindir; bağlantıyı başkalarıyla paylaşmayın.</footer>
+<footer class="wrap">Liva Dış Ticaret ve Lojistik · 0216 456 68 90 · Liste, Evrak Takip kayıtlarından pazartesi ile cumartesi arası 13.00 ve 18.00'de güncellenir. Bu sayfa yalnızca antrepo içindir, bağlantıyı başkalarıyla paylaşmayın.</footer>
 <dialog id="dlg" aria-label="Teslim formu"></dialog>
 <script>
 {
@@ -82,6 +84,9 @@ const norm=s=>String(s??'').toLocaleUpperCase('tr').replace(/İ/g,'I').normalize
 const AYLAR=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
 const ayAd=k=>{const[y,m]=k.split('-');return AYLAR[+m-1]+' '+y};
 let K=[],tab='E';
+// Evrak Takip'ten güncelleme saatleri (pazartesi-cumartesi); zamanlama değişirse burayı da değiştirin
+const PLAN=[13,18];
+const sonPlan=n=>{for(let g=0;g<8;g++){const d=new Date(n);d.setDate(d.getDate()-g);if(d.getDay()===0)continue;for(const s of[...PLAN].reverse()){d.setHours(s,5,0,0);if(d<=n)return d}}return null};
 function draw(){
   const q=norm($('q').value),ay=$('ay').value,g=$('g').value;
   const f=K.filter(r=>(!ay||r[9]===ay)&&(!g||r[0]===g)&&(!q||r.n.includes(q)));
@@ -109,6 +114,10 @@ fetch('liste.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()
   K.sort((a,b)=>sk(b).localeCompare(sk(a))||a[1].localeCompare(b[1],'tr'));
   K.forEach((r,i)=>{r.i=i;r.n=norm(r[1]+' '+r[2]+' '+r[5]+' '+r[6])});
   const t=new Date(d.guncel);$('up').textContent=isNaN(t)?'':'Son güncelleme: '+t.toLocaleString('tr-TR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+  // beklenen son güncelleme saatinden 1 saat sonra hâlâ eski veri varsa uyar
+  const n=new Date(),bek=sonPlan(n),sa=Math.floor((n-t)/36e5);
+  $('eski').hidden=!(bek&&!isNaN(t)&&t<bek&&n-bek>36e5);
+  $('eski').textContent=`Liste ${sa} saattir güncellenmedi. Son durumu sormak için 0216 456 68 90'ı arayın.`;
   const aylar=[...new Set(K.map(r=>r[9]).filter(Boolean))].sort().reverse();
   const sAy=$('ay').value;
   $('ay').innerHTML='<option value="">Bütün aylar</option>'+aylar.map(k=>`<option value="${k}"${k===sAy?' selected':''}>${ayAd(k)}</option>`).join('');
