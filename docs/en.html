@@ -295,7 +295,8 @@ svg{overflow:hidden}
 .ofis3d{position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#e3f3f4,#f0f7f7);aspect-ratio:4/5;max-height:620px;width:100%;align-self:start;box-shadow:var(--gol2)}
 .ofis3d canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
 .ofis3d .tip{position:absolute;left:0;top:0;z-index:2;background:#fff;color:var(--ink);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45;box-shadow:0 14px 40px rgba(0,63,68,.22);border-left:4px solid var(--org);pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s;max-width:260px}
-.ofis3d .tip.on{opacity:1;transform:none}
+.ofis3d .tip.on,.ofis3d.no3d .tip{opacity:1;transform:none}
+.ofis3d.no3d .tip{left:20px!important;top:20px!important}.ofis3d.no3d .tip small,.ofis3d.no3d .ip{display:none}
 .ofis3d .tip b{display:block;font:700 17px 'Titillium Web',sans-serif;color:var(--pet)}
 .ofis3d .tip small{display:block;margin-top:6px;color:var(--tur-d);font-weight:600}
 .ofis3d .ip{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:#ffffffd9;color:var(--pet);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;pointer-events:none;white-space:nowrap}
@@ -609,6 +610,7 @@ $('sonuc').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const x
 // sanal ofis: imleç binanın üstüne gelince adres kartı açılır
 const box3 = document.getElementById('ofis3d');
 if (box3 && window.THREE) {
+try {
   const T = THREE;
   const tip = box3.querySelector('.tip');
   const R = new T.WebGLRenderer({antialias: true, alpha: true});
@@ -711,9 +713,10 @@ if (box3 && window.THREE) {
     R.render(S, C);
   }
   requestAnimationFrame(loop);
+} catch (err) { box3.classList.add('no3d'); }
 }
+if (box3 && !window.THREE) box3.classList.add('no3d');
 }
-
 </script>
 </body>
 </html>
