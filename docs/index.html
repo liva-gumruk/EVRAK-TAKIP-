@@ -98,10 +98,20 @@ html.tema-gecis,html.tema-gecis *{transition:background-color .35s ease,color .3
 #sahne text{font:600 17px Inter,sans-serif;fill:#e6f6f7;paint-order:stroke;stroke:#003f44;stroke-width:5px;stroke-linejoin:round}
 #sahne .nd.ana text,#sahne .mrk text{fill:#fff;font-weight:700;font-size:19px}
 #sahne .mrk circle{fill:#fff}#sahne .mrk .hl2{stroke:#fff}
-.rota-not{margin:6px 0 0;text-align:center;color:#a9d6da;font-size:14px}
+#sahne .rt.kpr{stroke:rgba(127,230,239,.22);stroke-width:1.1}
+#sahne .kp{opacity:0;animation:bel .5s var(--g) ease forwards;cursor:pointer;outline:none}
+#sahne .kp .ic{fill:#ffd166;stroke:#003f44;stroke-width:1.5}#sahne .kp .hit{fill:transparent}
+#sahne .kp:hover .ic,#sahne .kp:focus .ic,#sahne .kp.on .ic{fill:#fff;r:7px}
+#sahne .kp text{font-size:12.5px;font-weight:600;fill:#ffe6a6}
+#sahne .tip{pointer-events:none;opacity:0;transition:opacity .15s}#sahne .tip.on{opacity:1}
+#sahne .tip rect{fill:#fff;rx:8px}#sahne .tip text{fill:#003f44;stroke:none;font-weight:700}
+.kp-l{margin:14px 0 0;color:#cfeef1;font-size:14px}.kp-l summary{cursor:pointer;text-align:center;color:#ffe6a6;font-weight:600;list-style:none}
+.kp-l summary::-webkit-details-marker{display:none}.kp-l summary::after{content:' ▾'}.kp-l[open] summary::after{content:' ▴'}
+.kp-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px 22px;margin-top:14px}.kp-g b{display:block;color:#fff;font-size:14px}.kp-g span{color:#a9d6da}
+.rota-not{margin:10px 0 0;text-align:center;color:#a9d6da;font-size:14px}
 @keyframes ciz{to{stroke-dashoffset:0}}@keyframes bel{to{opacity:1}}@keyframes dalga{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
-@media(max-width:600px){#sahne text{font-size:34px;stroke-width:8px}#sahne .nd.ana text,#sahne .mrk text{font-size:36px}#sahne .harita{stroke-width:7px}.rota{padding:0 6px 16px}}
-@media (prefers-reduced-motion:reduce){#sahne .rt{stroke-dashoffset:0}#sahne .nd{opacity:1}#sahne .ar{display:none}}
+@media(max-width:600px){#sahne text{font-size:34px;stroke-width:8px}#sahne .nd.ana text,#sahne .mrk text{font-size:36px}#sahne .harita{stroke-width:7px}.rota{padding:0 6px 16px}#sahne .kp text{display:none}#sahne .kp .ic{r:7px}#sahne .tip text{font-size:30px}}
+@media (prefers-reduced-motion:reduce){#sahne .rt{stroke-dashoffset:0}#sahne .nd,#sahne .kp{opacity:1}#sahne .ar{display:none}}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 .q{background:#fff;color:var(--ink);border-radius:16px;padding:clamp(22px,3vw,32px);box-shadow:0 28px 70px rgba(0,0,0,.3)}
 .q h2{font-size:30px;color:var(--pet)}
@@ -148,7 +158,7 @@ html.tema-gecis,html.tema-gecis *{transition:background-color .35s ease,color .3
       <p class="not">Kişisel veriler <a href="kvkk.html">KVKK Aydınlatma Metni</a> kapsamında işlenir.</p>
     </div>
   </div>
-  <div class="rota"><svg id="sahne" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Erenköy ofisimizden Bolu depomuza, Kapıkule, Sarp, Gürbulak ve Habur sınır kapılarına ve Mersin Limanı'na uzanan rotalar"></svg><p class="rota-not">Erenköy'den işlemlerini yaptığımız yükleriniz; Bolu depomuz, sınır kapıları ve limanlar</p></div>
+  <div class="rota"><svg id="sahne" viewBox="0 0 1200 545" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Erenköy ofisimizden Bolu depomuza, Türkiye'nin 30 kara hudut kapısına ve Mersin Limanı'na uzanan rotalar"></svg><p class="rota-not">Erenköy'den işlemlerini yaptığımız yükleriniz; Bolu depomuz, sınır kapıları ve limanlar</p><details class="kp-l"><summary>Türkiye'nin 30 kara hudut kapısı</summary><div class="kp-g"><div><b>Bulgaristan</b><span>Kapıkule, Hamzabeyli, Dereköy</span></div><div><b>Yunanistan</b><span>Pazarkule, İpsala</span></div><div><b>Gürcistan</b><span>Sarp, Türkgözü, Aktaş</span></div><div><b>Ermenistan</b><span>Akyaka, Alican</span></div><div><b>Azerbaycan (Nahçıvan)</b><span>Dilucu</span></div><div><b>İran</b><span>Gürbulak, Borualan, Kapıköy, Esendere</span></div><div><b>Irak</b><span>Derecik, Üzümlü, Gülyazı, Habur</span></div><div><b>Suriye</b><span>Nusaybin, Şenyurt, Ceylanpınar, Akçakale, Mürşitpınar, Karkamış, Çobanbey, Öncüpınar, Zeytin Dalı, Cilvegözü, Yayladağı</span></div></div></details></div>
 </section>
 
 <style>
@@ -566,14 +576,25 @@ const P1=TR.map(([l,b])=>[X(l),Y(b)]),P2=AN.map(([l,b])=>[X(l),Y(b)]);let d='';
 for(let y=8;y<520;y+=13)for(let x=8;x<W;x+=13)if(ic(x,y,P1)||ic(x,y,P2))d+=`M${x} ${y}h.01`;
 const E=[29.1,40.97],H=[["Bolu Depomuz",31.6,40.73,1],["Kapıkule",26.66,41.72],["Sarp",41.55,41.52],["Gürbulak",44.35,39.42],["Habur",42.48,37.15],["Mersin Limanı",34.63,36.8]];
 const ex=X(E[0]),ey=Y(E[1]);
-let r='',n='',m='';
+let r='',n='',m='',k='';
+const KP=[["Kapıkule",26.66,41.72,"bg"],["Hamzabeyli",26.73,41.97,"bg"],["Dereköy",27.36,41.93,"bg"],["Pazarkule",26.5,41.65,"gr"],["İpsala",26.35,40.92,"gr"],["Sarp",41.55,41.52,"ge"],["Türkgözü",42.8,41.56,"ge"],["Aktaş",43.3,41.24,"ge"],["Akyaka",43.47,40.75,"am"],["Alican",43.65,40.07,"am"],["Dilucu",44.8,39.64,"az"],["Gürbulak",44.35,39.42,"ir"],["Borualan",44.55,39.55,"ir"],["Kapıköy",44.42,38.32,"ir"],["Esendere",44.5,37.73,"ir"],["Derecik",44.3,37.3,"iq"],["Üzümlü",43.6,37.27,"iq"],["Gülyazı",43.0,37.32,"iq"],["Habur",42.4,37.14,"iq"],["Nusaybin",41.21,37.07,"sy"],["Şenyurt",40.96,37.02,"sy"],["Ceylanpınar",40.04,36.84,"sy"],["Akçakale",38.95,36.71,"sy"],["Mürşitpınar",38.4,36.88,"sy"],["Karkamış",38.01,36.83,"sy"],["Çobanbey",37.27,36.67,"sy"],["Öncüpınar",37.1,36.65,"sy"],["Zeytin Dalı",36.62,36.5,"sy"],["Cilvegözü",36.66,36.22,"sy"],["Yayladağı",36.06,35.92,"sy"]];
+const UL={bg:'Bulgaristan',gr:'Yunanistan',ge:'Gürcistan',am:'Ermenistan',az:'Azerbaycan',ir:'İran',iq:'Irak',sy:'Suriye'};
+const ETK={'İpsala':[1,8],'Dereköy':[1,14],'Dilucu':[-1,-10],'Kapıköy':[-1,4],'Esendere':[-1,4],'Cilvegözü':[1,4],'Nusaybin':[0,18],'Karkamış':[0,18],'Akçakale':[0,18],'Türkgözü':[1,-9],'Aktaş':[1,4]};
+KP.forEach(([ad,l,b,u],i)=>{if(H.some(h=>h[0]===ad))return;const x=X(l),y=Y(b);{const dx=x-ex,dy=y-ey,L=Math.hypot(dx,dy),bk=Math.min(70,L*.18)*(dx<0?1:-1),cx=(ex+x)/2-dy/L*bk,cy=(ey+y)/2+dx/L*bk;
+ r+=`<path class="rt kpr" style="--g:${(.9+i*.04).toFixed(2)}s" d="M${ex.toFixed(1)} ${ey.toFixed(1)}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}" pathLength="1"/>`}
+ const e=ETK[ad],t=e?`<text x="${(x+(e[0]<0?-10:e[0]>0?10:0)).toFixed(1)}" y="${(y+e[1]).toFixed(1)}" text-anchor="${e[0]<0?'end':e[0]>0?'start':'middle'}">${ad}</text>`:'';
+ k+=`<g class="kp" tabindex="0" role="img" aria-label="${ad} Gümrük Kapısı, ${UL[u]}" data-a="${ad} · ${UL[u]}" data-x="${x.toFixed(1)}" data-y="${y.toFixed(1)}" style="--g:${(1.4+i*.05).toFixed(2)}s"><circle class="hit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="15"/><circle class="ic" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5"/>${t}</g>`});
 H.forEach(([ad,l,b,ana],i)=>{const x=X(l),y=Y(b),dx=x-ex,dy=y-ey,L=Math.hypot(dx,dy),bk=Math.min(110,L*.28)*(dx<0?1:-1);
  const cx=(ex+x)/2-dy/L*bk,cy=(ey+y)/2+dx/L*bk,yol=`M${ex.toFixed(1)} ${ey.toFixed(1)}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}`;
  r+=`<path class="rt${ana?' ana':''}" style="--g:${(.3+i*.18).toFixed(2)}s" d="${yol}" pathLength="1"/>`;
  m+=`<circle r="${ana?5:4}" class="ar${ana?' ana':''}"><animateMotion dur="${(3.2+i*.5).toFixed(1)}s" begin="${(1.6+i*.3).toFixed(1)}s" repeatCount="indefinite" path="${yol}"/></circle>`;
  const sol=x>W-170,ust=y<75;
  n+=`<g class="nd${ana?' ana':''}" style="--g:${(1+i*.18).toFixed(2)}s"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${ana?9:6}"/><circle class="hl" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${ana?9:6}"/><text x="${(x+(sol?-14:14)).toFixed(1)}" y="${(y+(ust?-14:5)).toFixed(1)}" text-anchor="${sol?'end':'start'}">${ad}</text></g>`});
-SV.innerHTML=`<path class="harita" d="${d}"/>${r}${m}${n}<g class="mrk"><circle cx="${ex}" cy="${ey}" r="22" class="hl2"/><circle cx="${ex}" cy="${ey}" r="10"/><text x="${ex+18}" y="${ey-18}">Erenköy · Ofisimiz</text></g>`;
+SV.innerHTML=`<path class="harita" d="${d}"/>${r}${m}${n}${k}<g class="mrk"><circle cx="${ex}" cy="${ey}" r="22" class="hl2"/><circle cx="${ex}" cy="${ey}" r="10"/><text x="${ex+18}" y="${ey-18}">Erenköy · Ofisimiz</text></g><g class="tip"><rect/><text/></g>`;
+const TP=SV.querySelector('.tip'),TR_=TP.querySelector('rect'),TT=TP.querySelector('text');let akt=null;
+const goster=g=>{if(akt)akt.classList.remove('on');akt=g;if(!g){TP.classList.remove('on');return}g.classList.add('on');TT.textContent=g.dataset.a;const x=+g.dataset.x,y=+g.dataset.y,bb=TT.getBBox(),w=bb.width+20,h=bb.height+12;let tx=Math.min(Math.max(x-w/2,4),W-w-4),ty=y-h-14;if(ty<4)ty=y+14;TR_.setAttribute('x',tx);TR_.setAttribute('y',ty);TR_.setAttribute('width',w);TR_.setAttribute('height',h);TT.setAttribute('x',tx+10);TT.setAttribute('y',ty+h/2+bb.height*.33);TP.classList.add('on')};
+SV.querySelectorAll('.kp').forEach(g=>{g.addEventListener('pointerenter',()=>goster(g));g.addEventListener('focus',()=>goster(g));g.addEventListener('click',e=>{e.stopPropagation();goster(akt===g?null:g)});g.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')goster(null)});g.addEventListener('blur',()=>goster(null))});
+document.addEventListener('click',()=>goster(null));
 })();
 
 // ---- evrak sorgu ----
