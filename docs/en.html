@@ -14,9 +14,9 @@
 <meta property="og:title" content="Liva Customs · Customs Brokerage at Erenköy, Istanbul">
 <meta property="og:description" content="Import, export, NCTS T1 and vehicle compliance at Erenköy Customs since 2009. Temporary storage in Bolu. Track your documents online.">
 <meta property="og:url" content="https://www.livagumrukleme.net/en.html">
-<meta property="og:image" content="https://www.livagumrukleme.net/foto/ofis-cephe.jpg">
+<meta property="og:image" content="https://www.livagumrukleme.net/logo/icon-512.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Liva Gümrükleme","legalName":"Liva Dış Ticaret ve Lojistik Ltd. Şti.","url":"https://www.livagumrukleme.net/","logo":"https://www.livagumrukleme.net/logo/icon-512.png","image":"https://www.livagumrukleme.net/foto/ofis-cephe.jpg","telephone":"+902164566890","email":"info@livagumrukleme.net","foundingDate":"2009","address":{"@type":"PostalAddress","streetAddress":"Atatürk Mahallesi, Sülün Caddesi, Eylül Sokak, Ziyabey İş Merkezi No: 8 Daire: 3","addressLocality":"Ataşehir","addressRegion":"İstanbul","addressCountry":"TR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Liva Gümrükleme","legalName":"Liva Dış Ticaret ve Lojistik Ltd. Şti.","url":"https://www.livagumrukleme.net/","logo":"https://www.livagumrukleme.net/logo/icon-512.png","image":"https://www.livagumrukleme.net/logo/icon-512.png","telephone":"+902164566890","email":"info@livagumrukleme.net","foundingDate":"2009","address":{"@type":"PostalAddress","streetAddress":"Atatürk Mahallesi, Sülün Caddesi, Eylül Sokak, Ziyabey İş Merkezi No: 8 Daire: 3","addressLocality":"Ataşehir","addressRegion":"İstanbul","addressCountry":"TR"}}</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/logo/favicon-96.png" sizes="96x96" type="image/png">
 <link rel="icon" href="/logo/icon-192.png" sizes="192x192" type="image/png">
@@ -31,7 +31,7 @@
    IDEA   liman manifestosu: koyu petrol bant, turkuaz yıldız işareti, konteyner turuncusu vurgu
    PICTURE ilk ekranda büyük başlık, istif konteyner ve TIR sahnesi; yanında evrak sorgu kartı
    COLOUR petrol #003f44, turkuaz #00abbd, açık #7fe6ef, turuncu #e4572e; TYPE Titillium Web + Inter
-   LAYOUT  menü, ilk ekran, rakamlar, hizmetler, nasıl çalışırız, ofisimiz (fotoğraf + adres + harita), alt bilgi */
+   LAYOUT  menü, 3D saha hikâyesi, ilk ekran, rakamlar, hizmetler, nasıl çalışırız, ofisimiz (3D sanal ofis + adres + harita), alt bilgi */
 :root{color-scheme:light;--pet:#003f44;--pet2:#00585e;--tur:#00abbd;--acik:#7fe6ef;--tur-d:#00777a;--org:#e4572e;--bg:#fff;--zem:#f0f7f7;--ink:#0e1a1b;--mut:#465b5d;--line:#d4e4e4}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -116,6 +116,7 @@ svg{overflow:hidden}
 .r .fb{grid-column:1/-1;justify-self:start;margin-top:6px;min-height:42px;font-size:15px;padding:0 16px;background:var(--zem);color:var(--pet);border:1px solid var(--line)}
 .bos{padding:14px 16px;border-radius:10px;background:var(--zem);color:var(--mut)}
 </style>
+
 <section class="hero">
   <div class="wrap">
     <div class="acilis">
@@ -290,9 +291,21 @@ svg{overflow:hidden}
 .map{border-radius:16px;overflow:hidden;border:1px solid var(--line);margin-top:28px;height:340px;background:var(--zem)}
 .map iframe{width:100%;height:100%;border:0;display:block}
 </style>
+<style>
+.ofis3d{position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#e3f3f4,#f0f7f7);aspect-ratio:4/5;max-height:620px;width:100%;align-self:start;box-shadow:var(--gol2)}
+.ofis3d canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
+.ofis3d .tip{position:absolute;left:0;top:0;z-index:2;background:#fff;color:var(--ink);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45;box-shadow:0 14px 40px rgba(0,63,68,.22);border-left:4px solid var(--org);pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s;max-width:260px}
+.ofis3d .tip.on{opacity:1;transform:none}
+.ofis3d .tip b{display:block;font:700 17px 'Titillium Web',sans-serif;color:var(--pet)}
+.ofis3d .tip small{display:block;margin-top:6px;color:var(--tur-d);font-weight:600}
+.ofis3d .ip{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:#ffffffd9;color:var(--pet);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;pointer-events:none;white-space:nowrap}
+</style>
 <section class="band ofis" id="ofis"><div class="wrap">
   <div class="grid2">
-    <div class="kayan" data-ad="Ofis" data-r='[["foto/ofis.jpg","Liva Customs office","Ziyabey İş Merkezi No: 8 Daire: 3 · Ataşehir"],["foto/ofis-cephe.jpg","Our office building","Ataşehir / Istanbul","64% 50%"],["foto/ofis-tabela.jpg","Liva Nakliyat &amp; Gümrükleme","Tel: +90 216 456 68 90 · Mobile: +90 535 636 24 27"]]'></div>
+    <div class="ofis3d" id="ofis3d" data-harita="https://www.google.com/maps/search/?api=1&amp;query=X4MM%2B7M+Ata%C5%9Fehir%2C+%C4%B0stanbul" aria-label="3D drawing of our office building; hover over the building to see the address">
+      <div class="tip" role="tooltip"><b>Liva Gümrükleme</b>Atatürk Mah., Sülün Cad., Eylül Sok.<br>Ziyabey İş Merkezi No: 8 Daire: 3<br>Ataşehir / İstanbul<small>Click for directions</small></div>
+      <span class="ip">Hover over the building</span>
+    </div>
     <div id="iletisim">
       <span class="eyebrow">Our office and contact</span>
       <h2>Minutes from Erenköy Customs</h2>
@@ -588,6 +601,119 @@ $('sonuc').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const x
   D.innerHTML=`<h3>${esc(x.fi)}</h3><p class="m">${esc([x.p,'Delivered '+x.t,[x.a,x.af].filter(Boolean).join(', ')].filter(Boolean).join(' · '))}</p>${x.f.filter(f=>/^[a-f0-9]{24}\.jpg$/.test(f)).map(f=>`<div class="pic"><img src="f/${f}" alt="Scanned delivery form"></div>`).join('')}<p class="m">Tap the form to enlarge it.</p><button class="btn t" id="kapat">Close</button>`;
   D.querySelectorAll('img').forEach(i=>i.onclick=()=>i.classList.toggle('big'));$('kapat').onclick=()=>D.close();D.showModal()};
 }
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+// sanal ofis: imleç binanın üstüne gelince adres kartı açılır
+const box3 = document.getElementById('ofis3d');
+if (box3 && window.THREE) {
+  const T = THREE;
+  const tip = box3.querySelector('.tip');
+  const R = new T.WebGLRenderer({antialias: true, alpha: true});
+  R.setPixelRatio(Math.min(devicePixelRatio, 2));
+  R.shadowMap.enabled = true; R.shadowMap.type = T.PCFSoftShadowMap;
+  R.outputEncoding = T.sRGBEncoding; R.toneMapping = T.ACESFilmicToneMapping;
+  box3.prepend(R.domElement);
+  const S = new T.Scene();
+  const C = new T.OrthographicCamera(-1, 1, 1, -1, .1, 400);
+  S.add(new T.HemisphereLight('#ffffff', '#9fc9cc', .8));
+  const sun = new T.DirectionalLight('#ffffff', .9); sun.position.set(-20, 40, 25); sun.castShadow = true;
+  sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, {left: -25, right: 25, top: 25, bottom: -25}); sun.shadow.camera.updateProjectionMatrix();
+  S.add(sun);
+  const mats = {};
+  const M = (c, r = .85, e) => mats[c + r + (e || '')] || (mats[c + r + (e || '')] = new T.MeshStandardMaterial({color: c, roughness: r, emissive: e || '#000000'}));
+  const bx = (w, h, d, m, x, y, z, p = S) => { const o = new T.Mesh(new T.BoxGeometry(w, h, d), typeof m === 'string' ? M(m) : m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
+  const cv = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new T.CanvasTexture(c); t.encoding = T.sRGBEncoding; t.anisotropy = 4; return {t, c}; };
+
+  const g0 = new T.Mesh(new T.PlaneGeometry(200, 200), M('#eef6f6', 1)); g0.rotation.x = -Math.PI / 2; g0.receiveShadow = true; S.add(g0);
+  bx(60, .05, 6, '#cfdcdd', 0, .02, 9);
+  for (let x = -28; x < 30; x += 4) bx(2, .06, .18, '#ffffff', x, .05, 9);
+  bx(60, .25, 3, '#e3eded', 0, .12, 4.6);
+
+  // bina
+  const B = new T.Group(); S.add(B);
+  const wall = M('#fbfdfd'), glass = M('#9cc9d0', .25), band = M('#dfe9ea');
+  bx(14, 16, 9, wall, 0, 8, -2, B);
+  bx(14.4, .5, 9.4, '#5b6b6d', 0, 16.25, -2, B);
+  const FLOORS = 5;
+  for (let f = 0; f < FLOORS; f++) {
+    const y = 1.9 + f * 3;
+    bx(12.6, 1.6, .1, glass, 0, y + .3, 2.52, B);
+    bx(.1, 1.6, 7.6, glass, 7.02, y + .3, -2, B);
+    bx(14.1, .25, 9.1, band, 0, y - .7, -2, B);
+  }
+  // Liva'nın katı: turuncu çerçeve
+  const LF = 1, ly = 1.9 + LF * 3;
+  const hiM = new T.MeshStandardMaterial({color: '#e4572e', roughness: .6, emissive: '#e4572e', emissiveIntensity: .25});
+  bx(12.8, .14, .14, hiM, 0, ly + 1.15, 2.6, B); bx(12.8, .14, .14, hiM, 0, ly - .55, 2.6, B);
+  bx(.14, 1.84, .14, hiM, -6.4, ly + .3, 2.6, B); bx(.14, 1.84, .14, hiM, 6.4, ly + .3, 2.6, B);
+  // giriş ve tabela
+  bx(4, 2.6, .6, '#5b6b6d', 0, 1.3, 2.7, B);
+  bx(5.2, .3, 2, '#003f44', 0, 2.75, 3.4, B);
+  const sign = cv(1024, 300, (g, w, h) => { g.fillStyle = '#003f44'; g.fillRect(0, 0, w, h); });
+  const signM = new T.MeshStandardMaterial({map: sign.t, roughness: .7});
+  const plate = bx(6, 1.8, .2, signM, 0, ly + 3.2, 2.65, B);
+  plate.material = [M('#003f44'), M('#003f44'), M('#003f44'), M('#003f44'), signM, M('#003f44')];
+  const img = new Image();
+  img.onload = () => { const g = sign.c.getContext('2d'); g.drawImage(img, 70, 40, 884, 220); sign.t.needsUpdate = true; };
+  img.src = 'logo/liva-logo-beyaz.svg';
+  // komşu bloklar ve sokak
+  bx(8, 10, 8, '#e9f1f2', -13, 5, -3); bx(8.2, .4, 8.2, '#5b6b6d', -13, 10.2, -3);
+  bx(9, 12, 8, '#f3f8f8', 13, 6, -3); bx(9.2, .4, 8.2, '#5b6b6d', 13, 12.2, -3);
+  for (let f = 0; f < 3; f++) { bx(7, 1.2, .1, glass, -13, 2.2 + f * 3, 1.03); bx(8, 1.2, .1, glass, 13, 2.2 + f * 3.4, 1.03); }
+  const treeM = M('#00abbd', .9);
+  [[-8, 5], [8, 5], [-18, 5], [18, 5], [-3, 13], [12, 13]].forEach(([x, z], i) => {
+    const s = .7 + (i % 2) * .25; const t = new T.Mesh(new T.IcosahedronGeometry(1.4 * s, 0), treeM); t.position.set(x, 2.4 * s + .6, z); t.castShadow = true; S.add(t); bx(.25, 1.1, .25, '#8a6a4a', x, .55, z);
+  });
+  const car = (x, z, c) => { const g = new T.Group(); g.position.set(x, 0, z); S.add(g); bx(3.6, .8, 1.7, c, 0, .7, 0, g); bx(2, .7, 1.5, '#cfe3e6', -.2, 1.4, 0, g); return g; };
+  const cars = [car(-6, 8, '#e4572e'), car(9, 10.2, '#00585e')];
+
+  // imleç: binanın üstünde mi
+  const ray = new T.Raycaster(), m2 = new T.Vector2();
+  let over = false, mx = 0, my = 0, yawT = 0, yaw = 0;
+  function pick(e) {
+    const r = box3.getBoundingClientRect();
+    mx = e.clientX - r.left; my = e.clientY - r.top;
+    m2.set(mx / r.width * 2 - 1, -(my / r.height) * 2 + 1);
+    ray.setFromCamera(m2, C);
+    over = ray.intersectObject(B, true).length > 0;
+    yawT = (mx / r.width - .5) * .5;
+  }
+  box3.addEventListener('pointermove', pick);
+  let ptype = 'mouse';
+  box3.addEventListener('pointerdown', (e) => { ptype = e.pointerType; pick(e); });
+  box3.addEventListener('pointerleave', () => { over = false; yawT = 0; });
+  box3.addEventListener('click', () => { if (over && ptype === 'mouse') window.open(box3.dataset.harita, '_blank', 'noopener'); });
+
+  function size() { R.setSize(box3.clientWidth, box3.clientHeight, false); }
+  addEventListener('resize', size); size();
+  let vis = true;
+  new IntersectionObserver((es) => { vis = es[0].isIntersecting; }).observe(box3);
+  let last = performance.now(), glow = 0;
+  function loop(now) {
+    requestAnimationFrame(loop);
+    if (!vis) return;
+    const dt = Math.min(.05, (now - last) / 1000); last = now;
+    yaw += (yawT - yaw) * Math.min(1, dt * 3);
+    const az = Math.PI / 4 + yaw + Math.sin(now / 6000) * .08, el = .55, D = 80, tx = 0, ty = 6, tz = 0;
+    C.position.set(tx + D * Math.cos(el) * Math.sin(az), ty + D * Math.sin(el), tz + D * Math.cos(el) * Math.cos(az));
+    const a = box3.clientWidth / box3.clientHeight, h = 14;
+    C.left = -h * a; C.right = h * a; C.top = h; C.bottom = -h; C.updateProjectionMatrix(); C.lookAt(tx, ty, tz);
+    glow += ((over ? 1 : 0) - glow) * Math.min(1, dt * 6);
+    hiM.emissiveIntensity = .25 + glow * .9;
+    B.position.y = glow * .3;
+    cars[0].position.x = ((now / 260) % 60) - 30;
+    tip.classList.toggle('on', over);
+    if (over) { tip.style.left = Math.min(mx + 16, box3.clientWidth - tip.offsetWidth - 8) + 'px'; tip.style.top = Math.max(8, my - tip.offsetHeight - 12) + 'px'; }
+    box3.style.cursor = over ? 'pointer' : 'default';
+    R.render(S, C);
+  }
+  requestAnimationFrame(loop);
+}
+}
+
 </script>
 </body>
 </html>

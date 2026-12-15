@@ -13,9 +13,15 @@ def rep(a,b,n=1):
 i=s.index('<section class="band bulten" id="bulten">'); j=s.index('</section>',i)+len('</section>\n\n'); s=s[:i]+s[j:]
 rep('<a href="#bulten">Bülten</a>','')
 rep('<a href="#bulten">Dış Ticaret Bülteni</a><br>','')
+# 3D saha hikâyesi yalnız Türkçe sayfada
+i=s.index('<style>\n/* 3D saha'); j=s.index('</section>',i)+len('</section>\n'); s=s[:i]+s[j:]
+i=s.index('<script>\n// 3D saha betiği'); j=s.index('</script>\n',i)+len('</script>\n'); s=s[:i]+s[j:]
 # bülten betiğini çıkar
 i=s.index("// dış ticaret bülteni: haberler.json'dan okunur"); j=s.index('// mobil menü\n',i); s=s[:i]+s[j:]
 T=[
+('aria-label="Ofis binamızın 3D çizimi; imleci binanın üstüne getirince adres görünür"','aria-label="3D drawing of our office building; hover over the building to see the address"'),
+('<small>Yol tarifi için tıklayın</small>','<small>Click for directions</small>'),
+('>İmleci binanın üstüne getirin<','>Hover over the building<'),
 ('<html lang="tr">','<html lang="en">'),
 ('<title>Liva Gümrükleme · İthalat, İhracat ve Gümrük Müşavirliği · Erenköy</title>','<title>Liva Customs · Import, Export and Customs Brokerage · Erenköy, Istanbul</title>'),
 ("content=\"Liva Gümrükleme, 2009'dan beri İstanbul Erenköy Gümrük Müdürlüğü'nde ithalat, ihracat, NCTS T1 ve araç uygunluk işlemlerini yürütür. Antrepo evrakınızı plakayla online sorgulayın.\"","content=\"Since 2009, Liva Customs has handled import, export, NCTS T1 and vehicle compliance procedures at Erenköy Customs, Istanbul. Temporary storage in Bolu and online document tracking.\""),
@@ -121,8 +127,6 @@ T=[
 # slider metinleri
 ('["foto/bolu-gumruk.jpg","Bolu Gümrük Müdürlüğü","Star Geçici Depolama yerimizin bağlı olduğu gümrük idaresi"],["foto/bolu-rampa.jpg","Yükleme rampaları","Star Geçici Depolama · Bolu"],["foto/bolu-depo.jpg","Depo girişi","Star Geçici Depolama · Bolu"]',
  '["foto/bolu-gumruk.jpg","Bolu Customs Directorate","The customs office supervising our Star Geçici Depolama facility"],["foto/bolu-rampa.jpg","Loading docks","Star Geçici Depolama · Bolu"],["foto/bolu-depo.jpg","Warehouse entrance","Star Geçici Depolama · Bolu"]'),
-('["foto/ofis.jpg","Liva Gümrükleme Ofisi","Ziyabey İş Merkezi No: 8 Daire: 3 · Ataşehir"],["foto/ofis-cephe.jpg","Ofis binamız","Ataşehir / İstanbul","64% 50%"],["foto/ofis-tabela.jpg","Liva Nakliyat &amp; Gümrükleme","Tel: 0216 456 68 90 · Gsm: 0535 636 24 27"]',
- '["foto/ofis.jpg","Liva Customs office","Ziyabey İş Merkezi No: 8 Daire: 3 · Ataşehir"],["foto/ofis-cephe.jpg","Our office building","Ataşehir / Istanbul","64% 50%"],["foto/ofis-tabela.jpg","Liva Nakliyat &amp; Gümrükleme","Tel: +90 216 456 68 90 · Mobile: +90 535 636 24 27"]'),
 # betik metinleri
 ("`<span>Telefon</span><a","`<span>Phone</span><a"),
 ("`<span>Cep / WhatsApp</span><a","`<span>Mobile / WhatsApp</span><a"),
