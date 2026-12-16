@@ -4,19 +4,26 @@
     <loc>https://www.livagumrukleme.net/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.livagumrukleme.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.livagumrukleme.net/en.html"/>
-    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.livagumrukleme.net/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.livagumrukleme.net/en.html</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.livagumrukleme.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.livagumrukleme.net/en.html"/>
-    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.livagumrukleme.net/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.livagumrukleme.net/kvkk.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.livagumrukleme.net/tanitim/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>
