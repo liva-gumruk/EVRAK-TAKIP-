@@ -26,7 +26,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#003f44">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600;700&family=Inter:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap&subset=latin-ext" rel="stylesheet">
 <script>(function(){var t;try{t=localStorage.getItem('liva-tema')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name=theme-color]');if(m&&t==='dark')m.content='#04191b'})()</script>
 <style>
 /* VOICE  kendinden emin, köklü bir Erenköy gümrük müşavirliği; 2009'dan beri sahada
@@ -34,16 +34,16 @@
    PICTURE ilk ekranda büyük başlık, istif konteyner ve TIR sahnesi; yanında evrak sorgu kartı
    COLOUR petrol #003f44, turkuaz #00abbd, açık #7fe6ef, turuncu #e4572e; TYPE Titillium Web + Inter
    LAYOUT  menü, ilk ekran, rakamlar, hizmetler, nasıl çalışırız, ofisimiz (fotoğraf + adres + harita), alt bilgi */
-:root{color-scheme:light;--pet:#003f44;--pet2:#00585e;--tur:#00abbd;--acik:#7fe6ef;--tur-d:#00777a;--org:#e4572e;--bg:#fff;--zem:#f0f7f7;--ink:#0e1a1b;--mut:#465b5d;--line:#d4e4e4}
+:root{color-scheme:light;--pet:#003f44;--pet2:#00585e;--tur:#00abbd;--acik:#7fe6ef;--tur-d:#00777a;--org:#c94a20;--bg:#fff;--zem:#f0f7f7;--ink:#0e1a1b;--mut:#465b5d;--line:#d4e4e4}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Titillium Web',Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'Titillium Web',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Titillium Web','Titillium Web',sans-serif;line-height:1.1;margin:0;text-wrap:balance}
 a{color:var(--tur-d)}
 .wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 24px;border-radius:8px;border:2px solid transparent;font:600 17px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 24px;border-radius:8px;border:2px solid transparent;font:600 17px 'Titillium Web',sans-serif;text-decoration:none;cursor:pointer}
 .btn.o{background:var(--org);color:#fff}.btn.w{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}.btn.t{background:var(--tur-d);color:#fff}
-.eyebrow{display:inline-block;font:600 15px Inter,sans-serif;color:var(--tur-d);margin-bottom:10px}
+.eyebrow{display:inline-block;font:600 15px 'Titillium Web',sans-serif;color:var(--tur-d);margin-bottom:10px}
 :focus-visible{outline:3px solid #ffb02e;outline-offset:2px}
 [hidden]{display:none!important}
 svg{overflow:hidden}
@@ -75,11 +75,11 @@ html.tema-gecis,html.tema-gecis *{transition:background-color .35s ease,color .3
 <header class="nav"><div class="wrap">
   <button class="mb" id="mb" aria-label="Menüyü aç" aria-expanded="false" aria-controls="anaMenu"><span></span><span></span><span></span></button>
   <a href="#" aria-label="Liva Gümrükleme ana sayfa"><img src="logo/liva-logo-beyaz.svg" alt="Liva Gümrükleme"></a>
-  <nav aria-label="Ana menü" id="anaMenu"><a href="#hakkimizda">Hakkımızda</a><a href="#hizmetler">Hizmetlerimiz</a><a href="#bolu">Bolu Depomuz</a><a href="#bulten">Bülten</a><a href="#ofis">Ofisimiz</a><a href="#iletisim">İletişim</a><a class="dil" href="en.html" lang="en" hreflang="en">EN</a><a class="c" href="#sorgu">Evrak Sorgula</a><button class="tema" type="button" aria-label="Koyu temaya geç" aria-pressed="false"><svg class="gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button></nav>
+  <nav aria-label="Ana menü" id="anaMenu"><a href="#hakkimizda">Hakkımızda</a><a href="#hizmetler">Hizmetlerimiz</a><a href="#bolu">Bolu Depomuz</a><a href="bulten.html">Bülten</a><a href="#ofis">Ofisimiz</a><a href="#iletisim">İletişim</a><a class="dil" href="en.html" lang="en" hreflang="en">EN</a><a class="c" href="#sorgu">Evrak Sorgula</a><button class="tema" type="button" aria-label="Koyu temaya geç" aria-pressed="false"><svg class="gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button></nav>
 </div></header>
 
 <style>
-#giris{height:640vh;position:relative;background:#eef0f2;color:#121417}
+#giris{--red:#c94a20;height:640vh;position:relative;background:#eef0f2;color:#121417}
 .gstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#eef0f2;cursor:grab}
 .gstage:active{cursor:grabbing}
 .gstage canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
@@ -95,7 +95,7 @@ html.tema-gecis,html.tema-gecis *{transition:background-color .35s ease,color .3
 .gcap h2{margin:0;font-family:'Titillium Web',sans-serif;line-height:1.05;font-size:clamp(30px,4.2vw,50px);font-weight:800}
 .gcap p{color:#4a525a;margin:12px 0 0;font-size:17px}
 .gsteps{position:absolute;right:clamp(16px,4vw,48px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;pointer-events:none}
-.gsteps span{width:10px;height:10px;border:1px solid #8a939b;display:block;transition:.3s}
+.gsteps span{width:10px;height:10px;border:1px solid #5e6e70;display:block;transition:.3s}
 .gsteps span.on{background:var(--red);border-color:var(--red)}
 .gstamp{position:absolute;left:50%;top:32%;transform:translate(-50%,-50%) scale(2.4) rotate(-12deg);opacity:0;border:5px solid var(--red);color:var(--red);padding:10px 22px;font:800 clamp(24px,4vw,44px) 'Titillium Web',sans-serif;text-align:center;line-height:1.1;pointer-events:none;background:#eef0f2cc}
 .gstamp small{display:block;font-size:.45em;font-weight:600;color:#2a3036}
@@ -108,9 +108,9 @@ html.tema-gecis,html.tema-gecis *{transition:background-color .35s ease,color .3
 .gpanel li b{font-weight:500}
 .gpanel li span{color:#4a525a}
 .gpanel li span.mv{color:var(--red);font-weight:500}
-.gpanel small{display:block;margin-top:8px;color:#8a939b;font-size:13px}
+.gpanel small{display:block;margin-top:8px;color:#5e6e70;font-size:13px}
 .gtrack{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:0;margin:0;padding:12px 18px;list-style:none;background:#ffffffeb;box-shadow:0 10px 30px #0000001a;pointer-events:none;max-width:calc(100% - 32px)}
-.gtrack li{display:flex;align-items:center;gap:8px;font-size:14px;color:#8a939b;padding:0 12px;white-space:nowrap}
+.gtrack li{display:flex;align-items:center;gap:8px;font-size:14px;color:#5e6e70;padding:0 12px;white-space:nowrap}
 .gtrack li i{width:12px;height:12px;border:2px solid #c9ced4;border-radius:50%;flex:none}
 .gtrack li.done{color:#121417}.gtrack li.done i{background:#121417;border-color:#121417}
 .gtrack li.now i{background:var(--red);border-color:var(--red)}.gtrack li.now{color:var(--red);font-weight:500}
@@ -235,6 +235,17 @@ const band = box(WX1 - WX0 + .2, 1.4, .1, bandM, (WX0 + WX1) / 2, WH - 1.2, WZ1 
 const roof = box(WX1 - WX0 + .6, .5, WZ1 - WZ0 + .6, roofM, (WX0 + WX1) / 2, WH + .25, (WZ0 + WZ1) / 2);
 const roofTxt = new T.Mesh(new T.PlaneGeometry(WX1 - WX0 - 2, WZ1 - WZ0 - 2), roofTxtM); roofTxt.rotation.x = -Math.PI / 2; roofTxt.position.set((WX0 + WX1) / 2, WH + .52, (WZ0 + WZ1) / 2); scene.add(roofTxt);
 box(DX1 - DX0, 1.2, 3, '#c9ced4', (DX0 + DX1) / 2, .6, WZ1 + 1.4);
+/* Liva totem tabelası */
+const livaM = canvasMat(512, 1024, (g, w, h) => { g.fillStyle = '#003f44'; g.fillRect(0, 0, w, h); g.fillStyle = '#7fe6ef'; g.fillRect(0, 0, w, 18);
+  g.fillStyle = '#ffffff'; g.font = FONT(150); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('LİVA', w / 2, h * .36);
+  g.fillStyle = '#7fe6ef'; g.font = `700 54px 'Titillium Web', Arial, sans-serif`; g.fillText('GÜMRÜKLEME', w / 2, h * .52);
+  g.fillStyle = '#cfeef1'; g.font = `600 40px 'Titillium Web', Arial, sans-serif`; g.fillText('Erenköy · 2009', w / 2, h * .64);
+  g.fillStyle = '#c94a20'; g.fillRect(w * .3, h * .78, w * .4, 10); });
+const totem = new T.Group(); scene.add(totem);
+box(.5, 2.4, .5, '#2a3036', 0, 1.2, 0, totem);
+const pano = new T.Mesh(new T.BoxGeometry(3.6, 7.2, .5), [M('#003f44', .7), M('#003f44', .7), M('#003f44', .7), M('#003f44', .7), livaM, livaM]);
+pano.position.set(0, 6, 0); pano.castShadow = true; totem.add(pano);
+totem.position.set(-19, 0, -8.5); totem.rotation.y = Math.PI / 4;
 // dock edge marks
 for (let x = DX0; x <= DX1; x += 1) box(.5, .06, .3, x % 2 ? '#f2b705' : '#2a3036', x + .25, 1.23, WZ1 + 2.9, scene, false);
 
@@ -504,7 +515,7 @@ requestAnimationFrame(frame);
 #sahne .nd circle{fill:#7fe6ef}#sahne .nd.ana circle{fill:#e4572e}
 #sahne .nd .hl,#sahne .hl2{fill:none!important;stroke:#7fe6ef;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:dalga 2.4s 2s ease-out infinite}
 #sahne .nd.ana .hl{stroke:#e4572e}
-#sahne text{font:600 17px Inter,sans-serif;fill:#e6f6f7;paint-order:stroke;stroke:#003f44;stroke-width:5px;stroke-linejoin:round}
+#sahne text{font:600 17px 'Titillium Web',sans-serif;fill:#e6f6f7;paint-order:stroke;stroke:#003f44;stroke-width:5px;stroke-linejoin:round}
 #sahne .nd.ana text,#sahne .mrk text{fill:#fff;font-weight:700;font-size:19px}
 #sahne .mrk circle{fill:#fff}#sahne .mrk .hl2{stroke:#fff}
 #sahne .rt.kpr{stroke:rgba(127,230,239,.22);stroke-width:1.1}
@@ -513,13 +524,13 @@ requestAnimationFrame(frame);
 #sahne .kp:hover .ic,#sahne .kp:focus .ic,#sahne .kp.on .ic{fill:#fff;r:7px}
 #sahne .kp text{font-size:12.5px;font-weight:600;fill:#ffe6a6}
 #sahne .kp.lm .ic{fill:#8fd3ff}#sahne .kp.lm text{fill:#cfeeff}
-.kp-lej{display:flex;justify-content:center;gap:18px;margin:6px 0 0;font-size:13px;color:#a9d6da}.kp-lej i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.kp-lej{display:flex;justify-content:center;gap:18px;margin:6px 0 0;font-size:13px;color:#d4eef0}.kp-lej i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
 #sahne .tip{pointer-events:none;opacity:0;transition:opacity .15s}#sahne .tip.on{opacity:1}
 #sahne .tip rect{fill:#fff;rx:8px}#sahne .tip text{fill:#003f44;stroke:none;font-weight:700}
 .kp-l{margin:14px 0 0;color:#cfeef1;font-size:14px}.kp-l summary{cursor:pointer;text-align:center;color:#ffe6a6;font-weight:600;list-style:none}
 .kp-l summary::-webkit-details-marker{display:none}.kp-l summary::after{content:' ▾'}.kp-l[open] summary::after{content:' ▴'}
-.kp-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px 22px;margin-top:14px}.kp-g b{display:block;color:#fff;font-size:14px}.kp-g span{color:#a9d6da}
-.rota-not{margin:10px 0 0;text-align:center;color:#a9d6da;font-size:14px}
+.kp-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px 22px;margin-top:14px}.kp-g b{display:block;color:#fff;font-size:14px}.kp-g span{color:#d4eef0}
+.rota-not{margin:10px 0 0;text-align:center;color:#d4eef0;font-size:14px}
 @keyframes ciz{to{stroke-dashoffset:0}}@keyframes bel{to{opacity:1}}@keyframes dalga{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
 @media(max-width:600px){#sahne text{font-size:34px;stroke-width:8px}#sahne .nd.ana text,#sahne .mrk text{font-size:36px}#sahne .harita{stroke-width:7px}.rota{padding:0 6px 16px}#sahne .kp text{display:none}#sahne .kp .ic{r:7px}#sahne .tip text{font-size:30px}}
 @media (prefers-reduced-motion:reduce){#sahne .rt{stroke-dashoffset:0}#sahne .nd,#sahne .kp{opacity:1}#sahne .ar{display:none}}
@@ -534,7 +545,7 @@ requestAnimationFrame(frame);
 #qa{text-transform:none!important;font-weight:500!important;letter-spacing:0!important}
 @media(max-width:480px){.q form{grid-template-columns:minmax(0,1fr)}}
 
-.q input{width:100%;min-height:56px;border:2px solid var(--line);border-radius:8px;padding:0 16px;font:600 19px Inter,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--ink)}
+.q input{width:100%;min-height:56px;border:2px solid var(--line);border-radius:8px;padding:0 16px;font:600 19px 'Titillium Web',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--ink)}
 .q input:focus{border-color:var(--tur);outline:none}
 .q .btn{min-height:56px}
 .q .not{font-size:14px;color:var(--mut);margin:14px 0 0}
@@ -618,7 +629,12 @@ requestAnimationFrame(frame);
 <style>
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr)}}.cards{;gap:18px}
 .card{border:1px solid var(--line);border-radius:14px;padding:26px;background:#fff;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 0 rgba(0,63,68,.04)}
-.card .ic{width:58px;height:58px;border-radius:12px;background:var(--zem);display:grid;place-items:center}
+.card .ic{display:none}
+.cards{counter-reset:hz}
+.card h3::before{counter-increment:hz;content:counter(hz,decimal-leading-zero);display:block;font:700 15px 'Titillium Web',sans-serif;letter-spacing:.08em;color:var(--org);margin-bottom:10px}
+.card.one h3::before{color:#7fe6ef}
+@media(min-width:1101px){.cards{grid-template-columns:repeat(6,minmax(0,1fr))!important}.card{grid-column:span 2}.card.one{grid-column:span 3;padding:38px 40px}.card.one h3{font-size:32px!important}.card.one p{font-size:18px}}
+@media(min-width:601px) and (max-width:1100px){.card.one{grid-column:span 2}}
 .card .ic svg{width:38px;height:38px}
 .card h3{font-size:24px;color:var(--pet)}
 .card p{margin:0;color:var(--mut);font-size:16px}
@@ -648,7 +664,7 @@ requestAnimationFrame(frame);
 .bolu ul{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:12px}
 .bolu li{position:relative;padding-left:28px;font-size:18px}
 .bolu li::before{content:"";position:absolute;left:0;top:.5em;width:12px;height:12px;border-radius:3px;background:var(--org)}
-.bgm{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:18px 20px;margin:0 0 24px}.bgm b{display:block;font:700 20px 'Titillium Web',sans-serif;color:var(--acik);margin-bottom:8px}.kv2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:16px}.kv2 span:nth-child(odd){color:#a9d6da}.kv2 a{color:#fff;font-weight:600}@media(max-width:520px){.kv2{grid-template-columns:minmax(0,1fr);gap:0}.kv2>*:nth-child(even){margin-bottom:8px}}
+.bgm{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:18px 20px;margin:0 0 24px}.bgm b{display:block;font:700 20px 'Titillium Web',sans-serif;color:var(--acik);margin-bottom:8px}.kv2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:16px}.kv2 span:nth-child(odd){color:#d4eef0}.kv2 a{color:#fff;font-weight:600}@media(max-width:520px){.kv2{grid-template-columns:minmax(0,1fr);gap:0}.kv2>*:nth-child(even){margin-bottom:8px}}
 .bolu svg{width:100%;height:auto;display:block;border-radius:16px}
 .kayan{position:relative;border-radius:16px;overflow:hidden;background:#00353a;aspect-ratio:3/4;max-height:620px;width:100%;align-self:start}
 .kayan .sl{position:absolute;inset:0;opacity:0;transition:opacity .6s;cursor:zoom-in}
@@ -702,7 +718,7 @@ requestAnimationFrame(frame);
   <p class="sub">Mevzuat değişiklikleri, Ticaret Bakanlığı duyuruları ve dış ticaret verileri; kısa özetleri ve kaynaklarıyla her gün güncellenir.</p>
   <div class="flt" id="flt" role="group" aria-label="Konuya göre süz" hidden></div>
   <div class="hab" id="hab"><p class="m">Bülten yükleniyor…</p></div>
-  <div class="acts" style="margin-top:22px"><button class="btn t" id="habTum" hidden>Tüm haberleri göster</button></div>
+  <div class="acts" style="margin-top:22px"><a class="btn t" id="habTum" href="bulten.html">Tüm haberler ve arşiv</a></div>
 </div></section>
 
 <section class="band alt"><div class="wrap">
@@ -742,7 +758,7 @@ requestAnimationFrame(frame);
 <style>
 .cta{background:var(--org);color:#fff;padding:clamp(40px,5vw,64px) 0}
 .cta .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
-.cta h2{font-size:clamp(28px,3.4vw,40px)}.cta p{margin:6px 0 0;font-size:18px;color:#ffe9e1}
+.cta h2{font-size:clamp(28px,3.4vw,40px)}.cta p{margin:6px 0 0;font-size:18px;color:#fff4ef}
 .cta .btn{background:#fff;color:var(--org)}
 footer{background:var(--pet);color:#bfe3e6;padding:36px 0;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:24px}
@@ -775,7 +791,7 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--org)}
 .btn{transition:transform .18s,box-shadow .18s,background .18s,border-color .18s}
 .btn:hover{transform:translateY(-1px)}.btn:active{transform:none}
-.btn.o:hover{box-shadow:0 10px 24px rgba(228,87,46,.35);background:#d84c23}
+.btn.o:hover{box-shadow:0 10px 24px rgba(228,87,46,.35);background:#b23d15}
 .btn.t:hover{box-shadow:0 10px 24px rgba(0,119,122,.3);background:#006a6d}
 .btn.w:hover{background:rgba(255,255,255,.1);border-color:#fff}
 /* menü */
@@ -784,7 +800,7 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .nav.kucuk{box-shadow:0 8px 24px rgba(0,0,0,.18)}.nav.kucuk .wrap{min-height:62px}
 .nav nav a{transition:background .15s,color .15s;font-size:15px}
 .nav nav a.aktif:not(.c){color:var(--acik);background:rgba(127,230,239,.1)}
-.nav nav a.c:hover{background:#d84c23}
+.nav nav a.c:hover{background:#b23d15}
 .nav nav a.dil{font-weight:700;letter-spacing:.04em;border:1px solid rgba(255,255,255,.3);padding:8px 12px}
 @media(max-width:860px){.nav nav a.dil{display:none}.nav.acik nav a.dil{display:block}}
 /* ilk ekran */
@@ -840,7 +856,7 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .ofis .kayan{box-shadow:var(--gol2)}
 .kv a{justify-self:start;text-decoration:none;border-bottom:2px solid rgba(0,119,122,.25)}.kv a:hover{border-color:var(--tur-d)}
 /* çağrı ve alt bilgi */
-.cta{background:linear-gradient(120deg,#e4572e,#d4441b);position:relative;overflow:hidden}
+.cta{background:linear-gradient(120deg,#c94a20,#b23d15);position:relative;overflow:hidden}
 .cta::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.2px);background-size:22px 22px;pointer-events:none}
 .cta .wrap{position:relative;z-index:1}
 .cta .btn:hover{box-shadow:0 12px 28px rgba(0,0,0,.2)}
@@ -882,7 +898,7 @@ footer a:hover{color:var(--acik)}
 .hb a:hover{text-decoration:underline}
 /* bülten filtresi */
 .flt{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
-.flt button{border:1px solid var(--line);background:#fff;color:var(--pet);border-radius:999px;padding:0 16px;min-height:40px;font:600 14px Inter,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.flt button{border:1px solid var(--line);background:#fff;color:var(--pet);border-radius:999px;padding:0 16px;min-height:40px;font:600 14px 'Titillium Web',sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .flt button:hover{border-color:var(--tur-d)}
 .flt button[aria-pressed="true"]{background:var(--pet);border-color:var(--pet);color:#fff}
 .flt button span{opacity:.6;margin-left:6px;font-weight:500}
@@ -958,16 +974,15 @@ document.documentElement.classList.add('js');
  const kart=h=>`<article class="hb"><div class="ust"><span class="kat${/mevzuat/i.test(h.kategori||'')?' mevzuat':''}">${esc(h.kategori||'Haber')}</span><time datetime="${esc(h.tarih)}">${esc(tf(h.tarih))}</time></div><h3>${esc(h.baslik)}</h3><p>${esc(h.ozet)}</p>${/^https:\/\//.test(h.link||'')?`<a href="${esc(h.link)}" target="_blank" rel="noopener nofollow">Kaynak: ${esc(h.kaynak||'bağlantı')} <span aria-hidden="true">↗</span></a>`:''}</article>`;
  const FL=$('flt');let L=[],kat='',hep=false;
  const ciz=()=>{const S=kat?L.filter(h=>(h.kategori||'Haber')===kat):L;
-  HB.innerHTML=S.length?(hep?S:S.slice(0,6)).map(kart).join(''):'<p class="m">Bu konuda haber yok.</p>';
-  TM.hidden=hep||S.length<=6;FL.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===kat)))};
- TM.onclick=()=>{hep=true;ciz()};
+  HB.innerHTML=S.length?S.slice(0,3).map(kart).join(''):'<p class="m">Bu konuda haber yok.</p>';
+  TM.hidden=S.length<=3;FL.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===kat)))};
  fetch('haberler.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
   L=(Array.isArray(d.haberler)?d.haberler:[]).filter(h=>h&&h.baslik).sort((a,b)=>String(b.tarih).localeCompare(String(a.tarih)));
   if(!L.length){HB.innerHTML='<p class="m">Şu an gösterilecek haber yok.</p>';return}
   if(d.guncel)$('bGuncel').textContent='Son güncelleme: '+tf(d.guncel);
   const say={};L.forEach(h=>{const k=h.kategori||'Haber';say[k]=(say[k]||0)+1});
   const K=Object.keys(say).sort((a,b)=>say[b]-say[a]||a.localeCompare(b,'tr'));
-  if(K.length>1){FL.innerHTML=`<button type="button" data-k="">Tümü<span>${L.length}</span></button>`+K.map(k=>`<button type="button" data-k="${esc(k)}">${esc(k)}<span>${say[k]}</span></button>`).join('');FL.hidden=false;
+  if(K.length>1){FL.innerHTML=`<button type="button" data-k="">Tümü<span>${L.length}</span></button>`+K.map(k=>`<button type="button" data-k="${esc(k)}">${esc(k)}<span>${say[k]}</span></button>`).join('');FL.hidden=true;
    FL.onclick=e=>{const b=e.target.closest('button');if(!b)return;kat=b.dataset.k;hep=false;ciz()}}
   ciz();
  }).catch(()=>{HB.innerHTML='<p class="m">Bülten şu an yüklenemedi, lütfen daha sonra tekrar deneyin.</p>'});}
