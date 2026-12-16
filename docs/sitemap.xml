@@ -32,4 +32,18 @@
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://www.livagumrukleme.net/bolu.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.livagumrukleme.net/bolu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.livagumrukleme.net/bolu-en.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.livagumrukleme.net/bolu-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.livagumrukleme.net/bolu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.livagumrukleme.net/bolu-en.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>
