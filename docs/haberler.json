@@ -1,6 +1,22 @@
 {
-  "guncel": "2026-12-16",
+  "guncel": "2026-12-17",
   "haberler": [
+    {
+      "tarih": "2026-12-17",
+      "kategori": "Dış ticaret verisi",
+      "baslik": "Tekstil makinelerinde ilk kez dış ticaret fazlası: 10 ayda 60 milyon dolar",
+      "ozet": "Ocak-ekim döneminde tekstil ve konfeksiyon makinesi ihracatı yüzde 10,5 düşüşle 774 milyon dolar, ithalatı yüzde 27 düşüşle 714 milyon dolar oldu. Sektör, fazlanın büyük ölçüde kapanan fabrikaların ikinci el makine satışından kaynaklandığını belirtiyor.",
+      "kaynak": "Ekonomi Gazetesi",
+      "link": "https://www.ekonomigazetesi.com/sektor-haberleri/daralma-makinede-ticaret-fazlasi-yaratti-94647"
+    },
+    {
+      "tarih": "2026-12-16",
+      "kategori": "Duyuru",
+      "baslik": "Türkiye ile Arnavutluk arasında JETCO kuruluyor, ticarette hedef 2 milyar dolar",
+      "ozet": "Ticaret Bakanı Bolat'ın 17 Aralık'taki Tiran ziyaretinde Ortak Ekonomik ve Ticari Komite kuruluş bildirgesi imzalanacak. Yaklaşık 1 milyar dolar olan ikili ticaret hacminin 2 milyar dolara çıkarılması hedefleniyor.",
+      "kaynak": "CNN Türk",
+      "link": "https://www.cnnturk.com/ekonomi/turkiye-ile-arnavutluk-arasinda-2-milyar-dolarlik-ticaret-hedefi-bakan-bolat-tirana-gidiyor-3507953"
+    },
     {
       "tarih": "2026-12-15",
       "kategori": "Mevzuat",
