@@ -1,6 +1,14 @@
 {
-  "guncel": "2026-12-19",
+  "guncel": "2026-12-20",
   "haberler": [
+    {
+      "tarih": "2026-12-19",
+      "kategori": "Dünyadan",
+      "baslik": "ABD mahkemesi: Dava açmayan ithalatçılar da IEEPA gümrük vergisi iadesi isteyebilecek",
+      "ozet": "ABD Uluslararası Ticaret Mahkemesi, IEEPA kapsamında tahsil edilen ek vergilerde dava açmamış ithalatçılara da şartlı iade yolunu açtı. CBP'ye iade başvuru sistemini kurması için süre verildi; toplam iadenin 30 milyar doları aşabileceği belirtiliyor.",
+      "kaynak": "Ankara Masası (AA)",
+      "link": "https://www.ankaramasasi.com.tr/haber/2235975/kucuk-ithalatcilara-mujde-abd-de-gumruk-vergisi-iadesi"
+    },
     {
       "tarih": "2026-12-18",
       "kategori": "Mevzuat",
