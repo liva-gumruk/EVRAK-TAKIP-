@@ -42,7 +42,7 @@ T=[
 ('<span>Plaka <em>(teyit için)</em></span>','<span>Vehicle plate <em>(to confirm)</em></span>'),
 ('<button class="btn t">Sorgula</button>','<button class="btn t">Search</button>'),
 ('<li>Alıcı firma adıyla, plakayla teyitli</li><li>İmzalı teslim formu görüntüsü</li><li>7/24, üyelik gerekmez</li>','<li>By consignee name, confirmed by plate</li><li>Signed delivery form image</li><li>24/7, no sign-up needed</li>'),
-('Liste pazartesi ile cumartesi arası 09.00–18.00 saatlerinde her saat güncellenir.','The list is updated every hour from 09:00 to 18:00, Monday to Saturday.'),
+('Liste pazartesi ile cumartesi arası 09.00–19.00 saatlerinde her saat güncellenir.','The list is updated every hour from 09:00 to 19:00, Monday to Saturday.'),
 ('<p class="not">Kişisel veriler <a href="kvkk.html">KVKK Aydınlatma Metni</a> kapsamında işlenir.</p>','<p class="not">Personal data is processed under our <a href="kvkk.html" hreflang="tr">privacy notice (KVKK, in Turkish)</a>.</p>'),
 ('aria-label="Erenköy ofisimizden Bolu depomuza, Kapıkule, Sarp, Gürbulak ve Habur sınır kapılarına ve Mersin Limanı\'na uzanan rotalar"','aria-label="Routes from our Erenköy office to our Bolu depot, to the Kapıkule, Sarp, Gürbulak and Habur border gates and to Mersin Port"'),
 ("Erenköy'den işlemlerini yaptığımız yükleriniz; Bolu depomuz, sınır kapıları ve limanlar","Cargo we clear at Erenköy: our Bolu depot, border gates and ports"),

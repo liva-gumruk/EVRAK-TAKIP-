@@ -74,7 +74,7 @@ footer{color:var(--mut);font-size:14px;padding:18px 0 40px}
   <p class="bilgi" id="say"></p>
   <div id="list"><p class="bos">Yükleniyor…</p></div>
 </main>
-<footer class="wrap">Liva Dış Ticaret ve Lojistik · 0216 456 68 90 · Liste, Evrak Takip kayıtlarından pazartesi ile cumartesi arası 09.00–18.00 saatlerinde her saat güncellenir. Bu sayfa yalnızca antrepo içindir, bağlantıyı başkalarıyla paylaşmayın.</footer>
+<footer class="wrap">Liva Dış Ticaret ve Lojistik · 0216 456 68 90 · Liste, Evrak Takip kayıtlarından pazartesi ile cumartesi arası 09.00–19.00 saatlerinde her saat güncellenir. Bu sayfa yalnızca antrepo içindir, bağlantıyı başkalarıyla paylaşmayın.</footer>
 <dialog id="dlg" aria-label="Teslim formu"></dialog>
 <script>
 {
@@ -85,7 +85,7 @@ const AYLAR=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağusto
 const ayAd=k=>{const[y,m]=k.split('-');return AYLAR[+m-1]+' '+y};
 let K=[],tab='E';
 // Evrak Takip'ten güncelleme saatleri (pazartesi-cumartesi); zamanlama değişirse burayı da değiştirin
-const PLAN=[9,10,11,12,13,14,15,16,17,18];
+const PLAN=[9,10,11,12,13,14,15,16,17,18,19];
 const sonPlan=n=>{for(let g=0;g<8;g++){const d=new Date(n);d.setDate(d.getDate()-g);if(d.getDay()===0)continue;for(const s of[...PLAN].reverse()){d.setHours(s,5,0,0);if(d<=n)return d}}return null};
 function draw(){
   const q=norm($('q').value),ay=$('ay').value,g=$('g').value;
