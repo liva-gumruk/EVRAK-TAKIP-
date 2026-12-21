@@ -1,6 +1,30 @@
 {
-  "guncel": "2026-12-20",
+  "guncel": "2026-12-21",
   "haberler": [
+    {
+      "tarih": "2026-12-21",
+      "kategori": "Dış ticaret verisi",
+      "baslik": "Serbest bölgelerden 11 ayda 12,08 milyar dolar ihracat, Kasım'da yüzde 22 artış",
+      "ozet": "Ticaret Bakanlığı verilerine göre 19 serbest bölgenin Ocak-Kasım ihracatı yüzde 6,9 artarak 12,08 milyar dolara çıktı. Kasım ihracatı 1,12 milyar dolar oldu; altı bölgede çift haneli büyüme görüldü.",
+      "kaynak": "Dünya Gazetesi",
+      "link": "https://www.dunya.com/ekonomi/serbest-bolgelerin-11-aylik-ihracat-bilancosu-belli-oldu-alti-bolgede-cift-haneli-buyume-haberi-851690"
+    },
+    {
+      "tarih": "2026-12-21",
+      "kategori": "Dünyadan",
+      "baslik": "AB büyükelçileri \"Made in EU\" yasasını yeniden görüşüyor, uzlaşı aranıyor",
+      "ozet": "AB'nin Sanayi Hızlandırma Yasası, geçen haftaki toplantının sonuçsuz kalmasının ardından COREPER'de yeniden ele alınıyor. Yıl sonuna kadar uzlaşı çıkmazsa görüşmeler Ocak'ta Litvanya dönem başkanlığında sürecek; Türkiye Gümrük Birliği haklarının korunmasını istiyor.",
+      "kaynak": "EKOTÜRK",
+      "link": "https://www.ekoturk.com/ekonomi-verileri/abde-made-in-eu-cikmazi-turkiye-icin-kritik-gun"
+    },
+    {
+      "tarih": "2026-12-21",
+      "kategori": "Duyuru",
+      "baslik": "Paslanmaz çelik vergileri mutfak eşyası ihracatını düşürdü, ithalat arttı",
+      "ozet": "Altı sektör derneği, paslanmaz yassı çelikte artırılan gümrük vergisi ve Çin'e yönelik damping önleminin metal mutfak eşyası ve endüstriyel mutfak ihracatını gerilettiğini, ithalatı ise artırdığını açıkladı; hızlı düzenleme talep etti.",
+      "kaynak": "Aydınlık",
+      "link": "https://www.aydinlik.com.tr/haber/ham-maddeye-vergi-ithal-urune-yaradi-604510"
+    },
     {
       "tarih": "2026-12-19",
       "kategori": "Dünyadan",
