@@ -74,7 +74,7 @@ footer{color:var(--mut);font-size:14px;padding:18px 0 40px}
   <p class="bilgi" id="say"></p>
   <div id="list"><p class="bos">Yükleniyor…</p></div>
 </main>
-<footer class="wrap">Liva Dış Ticaret ve Lojistik · 0216 456 68 90 · Liste, Evrak Takip kayıtlarından pazartesi ile cumartesi arası 13.00 ve 18.00'de güncellenir. Bu sayfa yalnızca antrepo içindir, bağlantıyı başkalarıyla paylaşmayın.</footer>
+<footer class="wrap">Liva Dış Ticaret ve Lojistik · 0216 456 68 90 · Liste, Evrak Takip kayıtlarından pazartesi ile cumartesi arası 09.00–18.00 saatlerinde her saat güncellenir. Bu sayfa yalnızca antrepo içindir, bağlantıyı başkalarıyla paylaşmayın.</footer>
 <dialog id="dlg" aria-label="Teslim formu"></dialog>
 <script>
 {
@@ -85,15 +85,16 @@ const AYLAR=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağusto
 const ayAd=k=>{const[y,m]=k.split('-');return AYLAR[+m-1]+' '+y};
 let K=[],tab='E';
 // Evrak Takip'ten güncelleme saatleri (pazartesi-cumartesi); zamanlama değişirse burayı da değiştirin
-const PLAN=[13,18];
+const PLAN=[9,10,11,12,13,14,15,16,17,18];
 const sonPlan=n=>{for(let g=0;g<8;g++){const d=new Date(n);d.setDate(d.getDate()-g);if(d.getDay()===0)continue;for(const s of[...PLAN].reverse()){d.setHours(s,5,0,0);if(d<=n)return d}}return null};
 function draw(){
   const q=norm($('q').value),ay=$('ay').value,g=$('g').value;
-  const f=K.filter(r=>(!ay||r[9]===ay)&&(!g||r[0]===g)&&(!q||r.n.includes(q)));
+  // arama yazılınca ay, liste ve durum seçimine bakılmaz: evrak nerede olursa olsun bulunur
+  const f=q?K.filter(r=>r.n.includes(q)):K.filter(r=>(!ay||r[9]===ay)&&(!g||r[0]===g));
   const c={E:0,T:0,A:f.length};for(const r of f)c[r[4]]=(c[r[4]]||0)+1;
-  $('ozet').innerHTML=[['E','Ofiste bekliyor'],['T','Teslim edildi'],['A','Hepsi']].map(([k,t])=>`<button data-t="${k}" aria-pressed="${k===tab}"><b>${c[k]||0}</b><span>${t}</span></button>`).join('');
-  const l=f.filter(r=>tab==='A'||r[4]===tab);
-  $('say').textContent=`${l.length} evrak gösteriliyor`+(ay?` · ${ayAd(ay)}`:'')+(g?` · ${g} kuryesi`:'');
+  $('ozet').innerHTML=[['E','Ofiste bekliyor'],['T','Teslim edildi'],['A','Hepsi']].map(([k,t])=>`<button data-t="${k}" aria-pressed="${q?k==='A':k===tab}"><b>${c[k]||0}</b><span>${t}</span></button>`).join('');
+  const l=f.filter(r=>q||tab==='A'||r[4]===tab);
+  $('say').textContent=q?`${l.length} evrak bulundu · bütün aylar ve listeler`:`${l.length} evrak gösteriliyor`+(ay?` · ${ayAd(ay)}`:'')+(g?` · ${g} kuryesi`:'');
   $('list').innerHTML=l.length?'<div class="bas"><span>Firma / Kurye</span><span>Plaka</span><span>Evrak</span><span>Durum</span></div>'+l.map(r=>`<div class="row"><div><b>${esc(r[1])}</b><div class="m">${esc(r[0])} kuryesi</div></div><div class="p">${esc(r[2])}</div><div class="m">${esc(r[3]||'Zarf')}</div><div>${r[4]==='T'?`<span class="s ok">Teslim edildi ${esc(r[7])}</span>${r[5]||r[6]?`<div class="m">${esc([r[5],r[6]].filter(Boolean).join(', '))}</div>`:''}${r[8].length?`<button class="fb" data-i="${r.i}">Teslim formunu gör</button>`:''}`:'<span class="s bz">Ofiste</span>'}</div></div>`).join(''):'<p class="bos">Bu aramaya uyan evrak yok.</p>';
 }
 function gunler(){
@@ -101,7 +102,7 @@ function gunler(){
   const gs=[...new Set(K.filter(r=>!ay||r[9]===ay).map(r=>r[0]))];
   $('g').innerHTML='<option value="">Bütün listeler</option>'+gs.map(x=>`<option${x===eski?' selected':''}>${esc(x)}</option>`).join('');
 }
-$('ozet').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;draw()}};
+$('ozet').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;$('q').value='';draw()}};
 $('list').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const r=K[+b.dataset.i],D=$('dlg');
   D.innerHTML=`<h2>${esc(r[1])}</h2><p class="m">${esc([r[2],r[0]+' kuryesi','Teslim '+r[7],[r[5],r[6]].filter(Boolean).join(', ')].filter(Boolean).join(' · '))}</p>${r[8].map(x=>`<div class="pic"><img src="../f/${x}" alt="Taranmış teslim formu"></div>`).join('')}<p class="m">Büyütmek için forma dokunun.</p><button class="kapat" id="kapat">Kapat</button>`;
   D.querySelectorAll('img').forEach(i=>i.onclick=()=>i.classList.toggle('big'));$('kapat').onclick=()=>D.close();D.showModal()};
