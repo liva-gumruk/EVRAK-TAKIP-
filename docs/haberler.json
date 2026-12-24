@@ -1,6 +1,22 @@
 {
-  "guncel": "2026-12-23",
+  "guncel": "2026-12-24",
   "haberler": [
+    {
+      "tarih": "2026-12-24",
+      "kategori": "Mevzuat",
+      "baslik": "Türkiye-Kuzey Makedonya STA'da menşe protokolü değişikliği onaylandı",
+      "ozet": "Ortak Komite'nin 1/2025 sayılı kararıyla STA'nın menşeli ürünler tanımı ve idari işbirliği yöntemlerini düzenleyen 2 No'lu Protokolü değiştirildi; karar 24 Aralık tarihli Resmi Gazete'de yayımlandı.",
+      "kaynak": "Bloomberg HT (Resmi Gazete)",
+      "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-24122026-3798686"
+    },
+    {
+      "tarih": "2026-12-24",
+      "kategori": "Dünyadan",
+      "baslik": "AB hibrit otomobil kotası: Türkiye'nin ilk dönem kotası erken dolabilir",
+      "ozet": "GlobalData hesaplarına göre AB'nin Türk hibritlerine talebi 126.320 adetlik kotayı yaklaşık 20 bin adet aşabilir; ilk dönem kotası bu hızla şubat sonundan yaklaşık 17 gün önce tükenebilir.",
+      "kaynak": "Haber Aktüel",
+      "link": "https://www.haberaktuel.com/hibrit-otomobil-ihracatinda-kota-sorunu-buyuyor-3550749"
+    },
     {
       "tarih": "2026-12-23",
       "kategori": "Duyuru",
