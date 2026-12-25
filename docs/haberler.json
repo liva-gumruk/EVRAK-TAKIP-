@@ -1,6 +1,22 @@
 {
-  "guncel": "2026-12-24",
+  "guncel": "2026-12-25",
   "haberler": [
+    {
+      "tarih": "2026-12-25",
+      "kategori": "Mevzuat",
+      "baslik": "Tasfiyelik eşyaya ek mali yükümlülük esası yeniden belirlendi",
+      "ozet": "25 Aralık Resmi Gazete'deki 12153 sayılı Cumhurbaşkanı Kararı ile Gümrük Kanunu kapsamında tasfiye edilecek eşyaya, İthalat Rejimi Kararı II sayılı listedeki nispi oranla ek mali yükümlülük uygulanacak. Tasfiyesi bitmemiş eşya da kapsamda.",
+      "kaynak": "Sabah",
+      "link": "https://www.sabah.com.tr/ekonomi/gumruk-vergilerinde-yeni-karar-bazi-esyalara-ek-mali-yukumluluk-uygulanacak-7729210"
+    },
+    {
+      "tarih": "2026-12-25",
+      "kategori": "Mevzuat",
+      "baslik": "Gümrüksüz satış mağazalarında depo-mağaza sevkiyatına elektronik bildirim zorunluluğu",
+      "ozet": "Gümrüksüz Satış Mağazaları Yönetmeliği değişikliğiyle aynı gümrük müdürlüğündeki depo ile mağaza arasındaki sevk ve iadeler elektronik olarak bildirilecek, en geç ertesi iş günü teyit edilecek. Düzenleme bir ay sonra yürürlüğe giriyor.",
+      "kaynak": "Sabah",
+      "link": "https://www.sabah.com.tr/ekonomi/gumruksuz-satis-magazalarinda-yeni-donem-sevkiyat-islemlerinde-degisiklik-7729212"
+    },
     {
       "tarih": "2026-12-24",
       "kategori": "Mevzuat",
