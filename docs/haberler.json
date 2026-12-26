@@ -1,6 +1,22 @@
 {
-  "guncel": "2026-12-25",
+  "guncel": "2026-12-26",
   "haberler": [
+    {
+      "tarih": "2026-12-25",
+      "kategori": "Mevzuat",
+      "baslik": "Pil ve akümülatör ithalatında yetkili gümrük idaresi listesine yeni idareler eklendi",
+      "ozet": "Gümrük İşlemleri Seri No: 220 Tebliği ile pil ve akümülatörlerin serbest dolaşıma girişinde yetkili gümrük idarelerini gösteren Seri No: 102 tablosuna yeni satırlar eklendi. Düzenleme yayımı tarihinde yürürlüğe girdi.",
+      "kaynak": "orgtr.org (Resmî Gazete 25.12.2026)",
+      "link": "https://orgtr.org/gumruk-genel-tebligi-gumruk-islemleri-seri-no-102nde-degisiklik-yapilmasina-dair-teblig-gumruk-islemleri-seri-no-220/"
+    },
+    {
+      "tarih": "2026-12-25",
+      "kategori": "Dış ticaret verisi",
+      "baslik": "MAKFED: Makine ithalatı yılı yaklaşık 48 milyar dolarla rekorla kapatabilir",
+      "ozet": "Makine Federasyonu, 2026'da makine üretiminin yüzde 6 gerilemesini, ithalatın ise yaklaşık 48 milyar dolarla rekor kırmasını bekliyor. Makine ithalatında Çin'in payı yüzde 30 civarında, ihracat üç yıldır 28-29 milyar dolarda yatay.",
+      "kaynak": "Endeks24",
+      "link": "https://www.endeks24.com/makine-uretimi-uc-yildir-daraliyor-bu-yil-beklenen-kayip-yuzde-6"
+    },
     {
       "tarih": "2026-12-25",
       "kategori": "Mevzuat",
