@@ -1,6 +1,14 @@
 {
-  "guncel": "2026-12-26",
+  "guncel": "2026-12-28",
   "haberler": [
+    {
+      "tarih": "2026-12-27",
+      "kategori": "Duyuru",
+      "baslik": "Yılın son Ekonomi Koordinasyon Kurulu toplantısında \"Made in EU\" yasası gündemde",
+      "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında 28 Aralık'ta toplanacak kurulda AB'nin Avrupa menşeini öne çıkaran düzenlemesi, küresel ticaretin seyri ve Avrupa ile üst düzey temas planı ele alınacak.",
+      "kaynak": "Cumhuriyet",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/saray-da-yilin-son-ekonomi-zirvesi-gundemde-made-in-eu-duzenlemesi-var-2568485"
+    },
     {
       "tarih": "2026-12-25",
       "kategori": "Mevzuat",
