@@ -1,6 +1,14 @@
 {
-  "guncel": "2026-12-28",
+  "guncel": "2026-12-29",
   "haberler": [
+    {
+      "tarih": "2026-12-28",
+      "kategori": "Duyuru",
+      "baslik": "Gümrük idareleri yıl sonu ihracat işlemleri için 31 Aralık'a kadar fazla mesai yapacak",
+      "ozet": "Gümrükler Genel Müdürlüğü talimatıyla gümrük idareleri 31 Aralık 2026 sonuna kadar açık kalacak. Yeni ihracat beyannamelerinin gecikmeden tescili, muayenelerin hızlı tamamlanması ve kapatma işlemlerinin aksatılmaması istendi.",
+      "kaynak": "Urfa GAP",
+      "link": "https://www.urfagap.com/gumruklerde-ihracat-islemleri-31-aralika-kadar-hizlandirilacak"
+    },
     {
       "tarih": "2026-12-27",
       "kategori": "Duyuru",
