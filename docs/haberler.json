@@ -1,6 +1,30 @@
 {
-  "guncel": "2026-12-29",
+  "guncel": "2026-12-30",
   "haberler": [
+    {
+      "tarih": "2026-12-30",
+      "kategori": "Mevzuat",
+      "baslik": "Gümrük müşavirliği asgari ücret tarifesinde ihracatçı indirimi yüzde 15'e indi",
+      "ozet": "Ticaret Bakanlığı tebliğiyle sektörel dış ticaret şirketleri, dış ticaret sermaye şirketleri ve YYS sahiplerine uygulanabilen indirim oranı yüzde 20'den yüzde 15'e düşürüldü. Ücret eşiklerini de artıran yeni tarife 1 Ocak 2027'de yürürlüğe giriyor.",
+      "kaynak": "Türkiye'de İş Dünyası",
+      "link": "https://turkiyedeisdunyasi.com/ekonomi/gumruk-musavirliginde-ihracat-indirimi-yuzde-15e-dusuruldu-29326"
+    },
+    {
+      "tarih": "2026-12-30",
+      "kategori": "Mevzuat",
+      "baslik": "Yurt dışından getirilen elektronik cihazlarda 2027 bandrol ücretleri değişmedi",
+      "ozet": "30 Aralık Resmi Gazete'deki 12171 sayılı Cumhurbaşkanı Kararı ile ticari amaç dışında getirilen cihazlarda 2019'daki avro bazlı tarife korundu. Cep telefonu için 20, bilgisayar ve tablet için 10 avro alınmaya devam edecek.",
+      "kaynak": "CNBC-e",
+      "link": "https://www.cnbce.com/haberler/yurt-disindan-getirilen-televizyon-ve-elektronik-cihazlarin-2027-bandrol-ucretleri-belli-oldu-h45087"
+    },
+    {
+      "tarih": "2026-12-28",
+      "kategori": "Mevzuat",
+      "baslik": "2027 yılı A.TR dolaşım belgesi ve menşe ispat belgesi bedelleri belirlendi",
+      "ozet": "Gümrükler Genel Müdürlüğü'nün 2026/14 sayılı genelgesiyle A.TR ve menşe ispat belgelerinin 2027 satış ve onay bedelleri açıklandı. 2025/15 sayılı önceki genelge 1 Ocak 2027 itibarıyla yürürlükten kalkıyor.",
+      "kaynak": "Alomaliye",
+      "link": "https://www.alomaliye.com/2026/12/28/2027-yili-a-tr-dolasim-belgesi-ve-mense-ispat-belgelerinin-satis-ve-onay-bedelleri/"
+    },
     {
       "tarih": "2026-12-28",
       "kategori": "Duyuru",
