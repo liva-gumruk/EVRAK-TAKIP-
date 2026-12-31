@@ -1,6 +1,30 @@
 {
-  "guncel": "2026-12-30",
+  "guncel": "2026-12-31",
   "haberler": [
+    {
+      "tarih": "2026-12-31",
+      "kategori": "Mevzuat",
+      "baslik": "Otomotiv çeliklerinde haksız rekabet önlemi muafiyet koşulları yeniden düzenlendi",
+      "ozet": "2026/17 sayılı tebliğde yapılan değişiklikle bazı özel çeliklerde muafiyet yalnızca motorlu kara taşıtı ve otomobil üretiminde kullanıma bağlandı; LP çelikler ve 780 MPa üzeri ileri yüksek dayanımlı çelikler kapsama eklendi. Hükümlerin bir kısmı 30 Ocak 2027'de yürürlüğe giriyor.",
+      "kaynak": "Döviz.com",
+      "link": "https://haber.doviz.com/yerel-ve-sektorel-haberleri/ticaret-bakanligi-otomotiv-celigi-ithalat-muafiyetini-yeniden-duzenledi/976773"
+    },
+    {
+      "tarih": "2026-12-31",
+      "kategori": "Mevzuat",
+      "baslik": "İthalatta gözetim: 2022/1 sayılı tebliğ listesine yeni eşya eklendi, 2020/8 kaldırıldı",
+      "ozet": "31 Aralık Resmî Gazete'de kayda alınan eşya listesine yeni satırlar eklendi ve kayıt belgesi başvurusundaki bir belge süresi 1 yıldan 3 yıla çıkarıldı; değişiklik 1 Ocak 2027'de yürürlüğe giriyor. Aynı sayıda 2020/8 sayılı gözetim tebliği yürürlükten kaldırıldı.",
+      "kaynak": "Müşavirler Kulübü",
+      "link": "https://musavirlerkulubu.com.tr/mevzuat/ithalatta-gozetim-uygulanmasina-iliskin-teblig-teblig-no-20221de-degisiklik-yapilmasina-dair-teblig-rPYRa"
+    },
+    {
+      "tarih": "2026-12-30",
+      "kategori": "Duyuru",
+      "baslik": "Türkiye-AB arasında YYS programlarının karşılıklı tanınması 1 Ocak 2027'de yürürlükte",
+      "ozet": "Ticaret Bakanlığı, Yetkilendirilmiş Yükümlü statülerinin karşılıklı tanınmasına ilişkin Gümrük İşbirliği Komitesi kararının 1 Ocak'ta yürürlüğe gireceğini duyurdu. Fiili uygulama, elektronik veri paylaşımına yönelik teknik çalışmalar tamamlanınca başlayacak.",
+      "kaynak": "Akşam",
+      "link": "https://www.aksam.com.tr/ekonomi/turkiye-ab-ticaretinde-yeni-donem-gumruk-islemleri-hizlanacak-maliyetler-azalacak/haber-1726388"
+    },
     {
       "tarih": "2026-12-30",
       "kategori": "Mevzuat",
