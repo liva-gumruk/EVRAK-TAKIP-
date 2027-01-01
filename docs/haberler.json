@@ -1,6 +1,22 @@
 {
-  "guncel": "2026-12-31",
+  "guncel": "2027-01-01",
   "haberler": [
+    {
+      "tarih": "2026-12-31",
+      "kategori": "Mevzuat",
+      "baslik": "2027 ithalat rejimi yayımlandı: 157 üründe gümrük vergisi getirildi veya artırıldı",
+      "ozet": "31 Aralık 3. mükerrer Resmi Gazete'deki kararlarla bazı temel tarım ürünlerinde indirimli vergi 31 Mart 2027'ye kadar sürecek. Filmaşin korunma önlemi üç yıl uzatıldı; beyaz eşya, enerji depolama ve yatırım makinelerinde vergi indirildi.",
+      "kaynak": "Haberler.com",
+      "link": "https://www.haberler.com/ekonomi/yeni-ithalat-ve-ilave-gumruk-vergisi-kararlari-20580766-haberi/"
+    },
+    {
+      "tarih": "2026-12-31",
+      "kategori": "Mevzuat",
+      "baslik": "Sanayi ürünleri ve Ukrayna menşeli eşya için 2027 tarife kontenjanları açıldı",
+      "ozet": "Aynı mükerrer sayıda 12205-12207 sayılı kararlarla sanayi ürünlerinde, 12208-12209 sayılı kararlarla Ukrayna menşeli sanayi ve tarım ürünlerinde tarife kontenjanları belirlendi; uygulama tebliğleri 2027/1-3 de yayımlandı.",
+      "kaynak": "BHA",
+      "link": "https://www.bha.net.tr/gundem/ithalata-iliskin-yeni-karar-ve-tebligler-yayimlandi/473112"
+    },
     {
       "tarih": "2026-12-31",
       "kategori": "Mevzuat",
