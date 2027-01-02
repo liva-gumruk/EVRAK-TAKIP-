@@ -1,6 +1,22 @@
 {
-  "guncel": "2027-01-01",
+  "guncel": "2027-01-02",
   "haberler": [
+    {
+      "tarih": "2027-01-02",
+      "kategori": "Denetim",
+      "baslik": "2027 ürün güvenliği ve denetimi tebliğleri yayımlandı: ithalat denetimleri genişledi",
+      "ozet": "Ticaret Bakanlığının 2027 ürün güvenliği ve denetimi tebliğleri yayımlandı. CE işaretli ürünlerde 15 GTİP için RoHS denetimi getirildi, izne tabi kimyasal ve ilaç etken maddesi listeleri genişletildi, 7223 sayılı Kanun kapsamındaki idari para cezaları güncellendi.",
+      "kaynak": "Hibya Haber Ajansı",
+      "link": "https://hibya.com/2027-yili-urun-guvenligi-ve-denetimi-tebligleri-resmi-gazetede-yayimlandi-1141826"
+    },
+    {
+      "tarih": "2027-01-01",
+      "kategori": "Mevzuat",
+      "baslik": "Kullanılmış ve yenileştirilmiş eşya ithalatında 2027 kuralları yürürlüğe girdi",
+      "ozet": "İkinci el eşya ithalatı izne bağlı kalırken bazı makinelerde 10 yaş sınırı uygulanacak, izinler uzatmasız altı ay geçerli olacak. 1 Ocak 2027 öncesi düzenlenmiş taşıma belgesiyle gelen eşya için 15 Şubat'a kadar eski hükümlerle başvuru yapılabilecek.",
+      "kaynak": "Ekonomim",
+      "link": "https://www.ekonomim.com/ekonomi/ikinci-el-esya-ithalatinin-2027-kurallari-belli-oldu-haberi-941070"
+    },
     {
       "tarih": "2026-12-31",
       "kategori": "Mevzuat",
